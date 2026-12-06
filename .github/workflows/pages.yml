@@ -28,6 +28,7 @@ jobs:
       - run: npm run build
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
+          VITE_APP_COMMIT: ${{ github.sha }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

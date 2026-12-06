@@ -8,6 +8,7 @@ declare const process: { env: Record<string, string | undefined> };
 export default defineConfig({
   // ב-GitHub Pages האתר יושב תחת /panel-designer/ — ה-workflow מגדיר BASE_PATH
   base: process.env.BASE_PATH ?? '/',
+  define: { __APP_VERSION__: JSON.stringify(process.env.npm_package_version ?? 'dev') },
   plugins: [
     react(),
     VitePWA({

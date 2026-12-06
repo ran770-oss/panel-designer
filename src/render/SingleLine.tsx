@@ -238,7 +238,7 @@ export function SingleLine({ panel, selectedId, issues, onSelect }: SingleLinePr
       circuitNo += 1;
       const c = n.circuit;
       out.push(
-        <g key={n.id} color={color} {...click}>
+        <g key={n.id} data-node-id={n.id} color={color} {...click}>
           <rect x={cx - COL / 2} y={y - 4} width={COL} height={B + 62 - y} fill="transparent" />
           <line x1={cx} y1={y - 4} x2={cx} y2={B + 1} {...S} />
           <circle cx={cx} cy={B + 3} r={2} {...S} />
@@ -295,7 +295,7 @@ export function SingleLine({ panel, selectedId, issues, onSelect }: SingleLinePr
     if (sev) parts.push(<circle key="sev" cx={cx + 3.5} cy={y + 2} r={1.3} fill={sev === 'error' ? '#d62828' : '#f4a100'} stroke="none" />);
 
     out.push(
-      <g key={n.id} color={color} {...click}>
+      <g key={n.id} data-node-id={n.id} color={color} {...click}>
         {l.span === 1 ? <rect x={cx - COL / 2} y={y} width={COL} height={SYM} fill="transparent" /> : null}
         {parts}
       </g>,

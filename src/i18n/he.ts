@@ -284,6 +284,26 @@ export const he = {
     connection: 'חיבור',
     unit: { A: 'A', W: 'W', kW: 'kW', mm2: 'mm²', m: "מ'", kA: 'kA', mA: 'mA' },
   },
+  feedback: {
+    beta: 'גרסת ניסיון',
+    betaTitle: 'גרסה לקבוצת מיקוד — נשמח להערות על כל דבר',
+    button: 'הערה',
+    buttonTitle: 'הצביעו על מקום במסך וכתבו הערה',
+    pickHint: 'לחצו על המקום שעליו ההערה · Esc לביטול',
+    placeholder: 'מה לא ברור, לא נכון או חסר כאן?',
+    name: 'שם (יישמר לפעם הבאה)',
+    send: 'שליחה',
+    cancel: 'ביטול',
+    sent: 'ההערה נשלחה — תודה!',
+    queued: 'ההערה נשמרה ותישלח כשיהיה חיבור',
+    notConnected: 'ההערה נשמרה במכשיר (איסוף ההערות עוד לא חובר)',
+    pending: (n: number) => `${n} ממתינות לשליחה`,
+    showPins: 'הצגת ההערות שלי',
+    hidePins: 'הסתרת ההערות שלי',
+    statusSent: 'נשלחה',
+    statusPending: 'ממתינה לשליחה',
+    remove: 'מחיקה מהמסך',
+  },
 };
 
 export type He = typeof he;

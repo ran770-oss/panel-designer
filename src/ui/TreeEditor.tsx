@@ -5,7 +5,7 @@ import { he } from '../i18n/he';
 import { deviceShort, iso } from '../render/common';
 import { currentPanel, useStore } from './store';
 
-function summary(n: Node): { title: string; meta: string } {
+export function nodeSummary(n: Node): { title: string; meta: string } {
   switch (n.kind) {
     case 'device':
       return { title: he.deviceType[n.device.type], meta: deviceShort(n.device) };
@@ -21,7 +21,7 @@ function summary(n: Node): { title: string; meta: string } {
 function Item({ n, depth, issues, no }: { n: Node; depth: number; issues: Map<string, 'error' | 'warning'>; no: Map<string, number> }) {
   const selectedId = useStore((s) => s.selectedId);
   const select = useStore((s) => s.select);
-  const s = summary(n);
+  const s = nodeSummary(n);
   const sev = issues.get(n.id);
   const kids = n.kind === 'device' || n.kind === 'group' ? n.children : n.kind === 'transfer' ? [n.child] : [];
   const circuitNo = no.get(n.id) ?? null;
@@ -31,6 +31,7 @@ function Item({ n, depth, issues, no }: { n: Node; depth: number; issues: Map<st
         className={`tree-item kind-${n.kind}${selectedId === n.id ? ' selected' : ''}`}
         style={{ paddingInlineStart: 8 + depth * 14 }}
         onClick={() => select(n.id)}
+        data-node-id={n.id}
       >
         {circuitNo !== null ? <span className="badge">{circuitNo}</span> : <span className={`kind-dot ${n.kind}`} />}
         <span className="ti-title">{iso(s.title)}</span>
