@@ -14,13 +14,17 @@ import { TreeEditor } from './TreeEditor';
 import { Field, Properties } from './Properties';
 
 const u = he.ui;
+const ICON = `${import.meta.env.BASE_URL}icon.svg`;
 
 function TemplatePicker({ onPick, onClose }: { onPick: (t: Template) => void; onClose?: () => void }) {
   return (
     <div className="picker">
       <div className="picker-head">
-        <h1>{he.appName}</h1>
-        <p>{u.chooseTemplate}</p>
+        <img src={ICON} className="logo" alt="" />
+        <div>
+          <h1>{he.appName}</h1>
+          <p>{u.chooseTemplate}</p>
+        </div>
         {onClose ? <button className="link" onClick={onClose}>{u.cancel}</button> : null}
       </div>
       <div className="cards">
@@ -186,7 +190,7 @@ export function App() {
   return (
     <div className="app">
       <header className="top">
-        <div className="brand">⚡ {he.appName}</div>
+        <div className="brand"><img src={ICON} alt="" />{he.appName}</div>
         <button className="proj" onClick={() => setProjDlg(true)}>
           {project.client || u.client}
           <small>{project.installer.company || u.installer}</small>
@@ -229,15 +233,20 @@ export function App() {
           </aside>
           <section className="canvas" onClick={() => st.select(panel.root.id)}>
             <div className="summary">
-              <span>{u.circuitsCount}: <bdi>{sum.circuits}</bdi></span>
-              <span>{u.totalLoad}: <bdi>{(sum.powerW / 1000).toFixed(1)} kW</bdi></span>
+              <span className="stat">{u.circuitsCount}: <b><bdi>{sum.circuits}</bdi></b></span>
+              <span className="stat">{u.totalLoad}: <b><bdi>{(sum.powerW / 1000).toFixed(1)} kW</bdi></b></span>
               {panel.supply.phases === 3 ? (
-                <span>
-                  <bdi>L1 {(sum.phases.L1 / 1000).toFixed(1)} · L2 {(sum.phases.L2 / 1000).toFixed(1)} · L3 {(sum.phases.L3 / 1000).toFixed(1)} kW</bdi>
-                </span>
+                <bdi className="phases">
+                  {(['L1', 'L2', 'L3'] as const).map((p) => (
+                    <span key={p} className="ph">
+                      <span className={`ph-dot ${p}`} />
+                      {p} <b>{(sum.phases[p] / 1000).toFixed(1)}</b> kW
+                    </span>
+                  ))}
+                </bdi>
               ) : null}
-              <span>
-                {u.totalModules}: <bdi>{sum.modules}{panel.enclosure ? ` / ${panel.enclosure.rows * panel.enclosure.modulesPerRow}` : ''}</bdi>
+              <span className="stat">
+                {u.totalModules}: <b><bdi>{sum.modules}{panel.enclosure ? ` / ${panel.enclosure.rows * panel.enclosure.modulesPerRow}` : ''}</bdi></b>
               </span>
             </div>
             {(() => {
