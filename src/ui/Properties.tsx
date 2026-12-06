@@ -1,7 +1,8 @@
 import type { ReactNode } from 'react';
 import type { CatalogItem, Circuit, Device, DeviceType, EnclosureItem, LoadType, Node, Panel, Provenance, Supply, SupplyType } from '../model/types';
 import { findNode } from '../model/tree';
-import { brands, breakingOptions, deviceFromCatalog, withBreakingKA, enclosures, getCatalogItem, getEnclosure, itemLabel, itemsOf, seriesOf } from '../catalog';
+import { withDevice } from '../model/cableDefaults';
+import { BREAKING_KA, brands, breakingOptions, deviceFromCatalog, withBreakingKA, enclosures, getCatalogItem, getEnclosure, itemLabel, itemsOf, seriesOf } from '../catalog';
 import { iso } from '../render/common';
 import { operatingHeightLimits, refLabel } from '../rules/engine';
 import { ALL_METHODS, GROUPING_ROWS, conductorData, izFor } from '../rules/conductors';
@@ -22,6 +23,11 @@ export function Field({ label, children, unit }: { label: string; children: Reac
     </label>
   );
 }
+
+/** רכיבים שרוחבם = מספר הקטבים — בלי שדה מודולים */
+const POLE_WIDTH = new Set<DeviceType>(['mcb', 'rcbo', 'rcd']);
+/** מחרוזות מקומיות (he.ts נערך כרגע בסשן אחר) */
+const OUT = { title: 'מעגלים ביציאה', label: 'שם המעגל', mm2: 'חתך כבל' };
 
 const num = (v: string) => (v === '' ? 0 : Number(v));
 const optNum = (v: string) => (v === '' ? undefined : Number(v));
@@ -44,7 +50,12 @@ function DeviceForm({ d, types, onChange }: { d: Device; types: DeviceType[]; on
   const brand = item?.brand ?? 'גנרי';
   const series = item?.series ?? '';
   const options = itemsOf(d.type, brand, series);
-  const set = (it: CatalogItem) => onChange({ ...deviceFromCatalog(it), interlock: d.interlock ?? it.specs.interlock });
+  const set = (it: CatalogItem) => {
+    const nd = deviceFromCatalog(it);
+    // פריט גנרי: כושר הניתוק נבחר ידנית — נשמר במעבר בין זרמים
+    const keepKA = it.brand === 'גנרי' && d.breakingKA !== undefined && BREAKING_KA[it.type]?.includes(d.breakingKA);
+    onChange({ ...nd, breakingKA: keepKA ? d.breakingKA : nd.breakingKA, interlock: d.interlock ?? it.specs.interlock });
+  };
   /** בחירת הפריט הקרוב ביותר לרכיב הנוכחי בתוך יצרן/סדרה חדשים */
   const pick = (type: DeviceType, b: string, s?: string) => {
     const cands = itemsOf(type, b, s);
@@ -121,9 +132,12 @@ function DeviceForm({ d, types, onChange }: { d: Device; types: DeviceType[]; on
           </select>
         </Field>
       ) : null}
-      <Field label={u.modules}>
-        <input type="number" min={1} step={0.5} value={d.modules} onChange={(e) => onChange({ ...d, modules: num(e.target.value) })} />
-      </Field>
+      {/* רוחב במודולים נגזר מהקטלוג (מספר הקטבים); עריכה ידנית רק לרכיב גנרי ייחודי */}
+      {brand === 'גנרי' && !POLE_WIDTH.has(d.type) ? (
+        <Field label={u.modules}>
+          <input type="number" min={1} step={0.5} value={d.modules} onChange={(e) => onChange({ ...d, modules: num(e.target.value) })} />
+        </Field>
+      ) : null}
       {d.type === 'ats' || d.type === 'manual-transfer' ? (
         <label className="check">
           <input type="checkbox" checked={!!d.interlock} onChange={(e) => onChange({ ...d, interlock: e.target.checked })} />
@@ -381,6 +395,31 @@ function HeightHint({ p }: { p: Panel }) {
   );
 }
 
+/** שם וחתך של המעגלים שיוצאים ישירות מהמפסק — בלי לעבור לצומת המעגל */
+function OutCircuits({ n, onChange }: { n: Extract<Node, { kind: 'device' }>; onChange: (id: string, c: Circuit) => void }) {
+  const outs = n.children.filter((c): c is Extract<Node, { kind: 'circuit' }> => c.kind === 'circuit');
+  if (!outs.length) return null;
+  return (
+    <>
+      <h4>{OUT.title}</h4>
+      {outs.map(({ id, circuit: c }) => (
+        <fieldset key={id} className="out-circuit">
+          <Field label={OUT.label}>
+            <input value={c.label} onChange={(e) => onChange(id, { ...c, label: e.target.value })} />
+          </Field>
+          <Field label={OUT.mm2} unit="mm²">
+            <select value={c.cable.mm2} onChange={(e) => onChange(id, { ...c, cable: { ...c.cable, mm2: Number(e.target.value) } })}>
+              {MM2.map((m) => (
+                <option key={m} value={m}>{m}</option>
+              ))}
+            </select>
+          </Field>
+        </fieldset>
+      ))}
+    </>
+  );
+}
+
 const DEVICE_TYPES: DeviceType[] = ['main-switch', 'mccb-rcd', 'mcb', 'rcd', 'rcbo', 'mccb', 'el-relay', 'spd', 'contactor'];
 
 export function Properties() {
@@ -398,7 +437,10 @@ export function Properties() {
         <div className="form">
           <h3>{he.nodeKind[n.kind]}</h3>
           {n.kind === 'device' ? (
-            <DeviceForm d={n.device} types={DEVICE_TYPES} onChange={(device) => set((m) => ({ ...m, device }) as Node)} />
+            <>
+              <DeviceForm d={n.device} types={DEVICE_TYPES} onChange={(device) => set((m) => withDevice(m, device))} />
+              <OutCircuits n={n} onChange={(id, circuit) => updateNode(id, (m) => ({ ...m, circuit }) as Node)} />
+            </>
           ) : null}
           {n.kind === 'circuit' ? (
             <CircuitForm c={n.circuit} three={three} onChange={(circuit) => set((m) => ({ ...m, circuit }) as Node)} />

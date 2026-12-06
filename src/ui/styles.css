@@ -170,7 +170,7 @@ h3 { font-size: 15px; line-height: 22px; font-weight: 600; margin: 16px 0 8px; d
 .actions { display: flex; gap: 6px; margin-inline-start: auto; flex-wrap: wrap; }
 
 .editor { flex: 1; display: grid; grid-template-columns: 320px 1fr 340px; min-height: 0; }
-.side { overflow: auto; padding: 4px 16px 16px; background: var(--panel); }
+.side { overflow: auto; padding: 4px 16px 80px; background: var(--panel); }
 .side.right { border-inline-end: 1px solid var(--line); }
 .side.left { border-inline-start: 1px solid var(--line); }
 .canvas { overflow: auto; padding: 16px; }
