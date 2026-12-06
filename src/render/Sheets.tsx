@@ -6,8 +6,10 @@ import { Sheet, contentArea, type Paper } from './common';
 import { SingleLine, singleLineSize } from './SingleLine';
 import { BomTable, CircuitTable, circuitRowsPerPage } from './CircuitTable';
 import { ClientPlan } from './ClientPlan';
+import { PanelFront, frontLayoutOf, frontSize } from './PanelFront';
+import { effectiveEnclosure } from '../model/front';
 
-export type SheetKind = 'single-line' | 'circuits' | 'bom' | 'client';
+export type SheetKind = 'single-line' | 'front' | 'circuits' | 'bom' | 'client';
 
 export interface SheetOptions {
   paper: Paper;
@@ -40,6 +42,23 @@ export function buildSheets(project: Project, panel: Panel, o: SheetOptions): Sh
       render: (page, pages) => (
         <Sheet paper={o.paper} orientation="landscape" project={project} panel={panel} title={`${u.singleLine}`} page={page} pages={pages} watermark={o.watermark} content={size}>
           <SingleLine panel={panel} />
+        </Sheet>
+      ),
+    });
+  }
+
+  if (want('front')) {
+    const enc = effectiveEnclosure(panel);
+    const size = frontSize(frontLayoutOf(panel, enc));
+    const orientation = size.h > size.w * 0.8 ? 'portrait' : 'landscape';
+    defs.push({
+      kind: 'front',
+      orientation,
+      paper: o.paper,
+      title: u.panelFront,
+      render: (page, pages) => (
+        <Sheet paper={o.paper} orientation={orientation} project={project} panel={panel} title={u.panelFront} page={page} pages={pages} watermark={o.watermark} content={size}>
+          <PanelFront panel={panel} enclosure={enc} />
         </Sheet>
       ),
     });

@@ -1,0 +1,9 @@
+/* סרגל חזית הלוח — רק טוקנים מ-DESIGN.md */
+.out-bar .field:has(.front-box),
+.out-bar .field:has(.front-pos) { grid-template-columns: auto auto; }
+.front-box { min-width: 200px; }
+.front-pos { display: inline-flex; gap: 4px; }
+.front-pos select { width: auto; }
+.front-note { order: 99; flex-basis: 100%; margin: 0; font-size: 12px; line-height: 16px; color: var(--muted); }
+.front-note.warn { color: var(--warn-ink); }
+.front-suggest { display: inline-flex; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); }

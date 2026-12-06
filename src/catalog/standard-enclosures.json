@@ -1,0 +1,157 @@
+{
+  "note": "גדלי קופסה מודולריים סטנדרטיים (שורות × מודולים בשורה). verified=true רק כשנמצא דגם יצרן בתצורה הזו. נבדק 06.12.2026.",
+  "sizes": [
+    {
+      "id": "12",
+      "modules": 12,
+      "rows": 1,
+      "modulesPerRow": 12,
+      "verified": true,
+      "source": "Hager Volta/Golf 1×12 (enclosures.json); ABB Mistral65 12M"
+    },
+    {
+      "id": "13",
+      "modules": 13,
+      "rows": 1,
+      "modulesPerRow": 13,
+      "verified": true,
+      "source": "Schneider Pragma — 13/18/24 מודולים בשורה, 1–6 שורות (se.com product-range 1161)"
+    },
+    {
+      "id": "18",
+      "modules": 18,
+      "rows": 1,
+      "modulesPerRow": 18,
+      "verified": true,
+      "source": "Hager Vega 1×18; ABB Mistral65 1SLM006502A1203 (18M, 1 שורה)"
+    },
+    {
+      "id": "24",
+      "modules": 24,
+      "rows": 2,
+      "modulesPerRow": 12,
+      "verified": true,
+      "source": "Gewiss GW40606 (12×2); Hager Volta 24"
+    },
+    {
+      "id": "26",
+      "modules": 26,
+      "rows": 2,
+      "modulesPerRow": 13,
+      "verified": true,
+      "source": "Schneider Pragma PRA45213 (2×13)"
+    },
+    {
+      "id": "36",
+      "modules": 36,
+      "rows": 2,
+      "modulesPerRow": 18,
+      "verified": true,
+      "source": "Hager Vega 36; Gewiss GW40107 (18×2); ABB Mistral65 36M 2R"
+    },
+    {
+      "id": "36-3x12",
+      "modules": 36,
+      "rows": 3,
+      "modulesPerRow": 12,
+      "verified": true,
+      "source": "Hager Volta/Golf 36 (3×12); ABB Mistral65 36M 3R"
+    },
+    {
+      "id": "48",
+      "modules": 48,
+      "rows": 4,
+      "modulesPerRow": 12,
+      "verified": true,
+      "source": "Hager Volta VU48ET, Golf VS412PF (4×12)"
+    },
+    {
+      "id": "48-2x24",
+      "modules": 48,
+      "rows": 2,
+      "modulesPerRow": 24,
+      "verified": true,
+      "source": "Hager Vega D FU22DN (48 מודולים, 2×24)"
+    },
+    {
+      "id": "52",
+      "modules": 52,
+      "rows": 4,
+      "modulesPerRow": 13,
+      "verified": true,
+      "source": "Schneider Pragma 4 שורות × 13"
+    },
+    {
+      "id": "54",
+      "modules": 54,
+      "rows": 3,
+      "modulesPerRow": 18,
+      "verified": true,
+      "source": "Hager Vega 54, Vector VE318F, IU54S; Gewiss GW40108 (18×3)"
+    },
+    {
+      "id": "60",
+      "modules": 60,
+      "rows": 5,
+      "modulesPerRow": 12,
+      "verified": true,
+      "source": "Hager Volta 60 (5×12) — enclosures.json"
+    },
+    {
+      "id": "72",
+      "modules": 72,
+      "rows": 4,
+      "modulesPerRow": 18,
+      "verified": true,
+      "source": "Hager Vega 72; Gewiss GW40109 (18×4); ABB Mistral65 72M"
+    },
+    {
+      "id": "72-3x24",
+      "modules": 72,
+      "rows": 3,
+      "modulesPerRow": 24,
+      "verified": true,
+      "source": "Hager Vega D (2–7 שורות × 24)"
+    },
+    {
+      "id": "96",
+      "modules": 96,
+      "rows": 4,
+      "modulesPerRow": 24,
+      "verified": true,
+      "source": "Hager Vega D FD42DN (96 מודולים, 4 שורות)"
+    },
+    {
+      "id": "108",
+      "modules": 108,
+      "rows": 6,
+      "modulesPerRow": 18,
+      "verified": true,
+      "source": "Hager IU108S (18M × 6 שורות)"
+    },
+    {
+      "id": "120",
+      "modules": 120,
+      "rows": 5,
+      "modulesPerRow": 24,
+      "verified": true,
+      "source": "Hager Vega D (5×24)"
+    },
+    {
+      "id": "144",
+      "modules": 144,
+      "rows": 6,
+      "modulesPerRow": 24,
+      "verified": true,
+      "source": "Hager Vega D (6×24)"
+    },
+    {
+      "id": "168",
+      "modules": 168,
+      "rows": 7,
+      "modulesPerRow": 24,
+      "verified": true,
+      "source": "Hager Vega D (7×24, 168 מודולים)"
+    }
+  ]
+}

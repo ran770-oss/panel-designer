@@ -6,7 +6,7 @@ import { migrateDevice } from '../catalog';
 import { instantiate, type Template } from '../templates';
 import type { Paper } from '../render/common';
 
-export type View = 'editor' | 'single-line' | 'circuits' | 'client';
+export type View = 'editor' | 'single-line' | 'front' | 'circuits' | 'client';
 
 export interface AppState {
   project: Project | null;

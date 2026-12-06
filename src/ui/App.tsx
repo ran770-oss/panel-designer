@@ -12,6 +12,7 @@ import { parsePriceCsv } from '../catalog';
 import { currentPanel, useStore, type View } from './store';
 import { TreeEditor } from './TreeEditor';
 import { Field, Properties } from './Properties';
+import { FrontControls } from './FrontControls';
 
 const u = he.ui;
 const ICON = `${import.meta.env.BASE_URL}icon.svg`;
@@ -133,6 +134,7 @@ function Disclaimer({ onAccept, onCancel }: { onAccept: () => void; onCancel: ()
 
 const VIEW_SHEETS: Record<Exclude<View, 'editor'>, SheetKind[]> = {
   'single-line': ['single-line'],
+  front: ['front'],
   circuits: ['circuits', 'bom'],
   client: ['client'],
 };
@@ -183,6 +185,7 @@ export function App() {
   const views: [View, string][] = [
     ['editor', u.editor],
     ['single-line', u.singleLine],
+    ['front', u.panelFront],
     ['circuits', u.circuitTable],
     ['client', u.clientPlan],
   ];
@@ -267,7 +270,8 @@ export function App() {
       ) : (
         <main className="outputs">
           <div className="out-bar">
-            {view === 'single-line' ? (
+            {view === 'front' ? <FrontControls /> : null}
+            {view === 'single-line' || view === 'front' ? (
               <Field label={u.paper}>
                 <select value={paper} onChange={(e) => st.setPaper(e.target.value as 'A4' | 'A3')}>
                   <option>A4</option>

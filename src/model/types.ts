@@ -61,7 +61,25 @@ export interface Panel {
   dwelling?: boolean;
   /** גובה מרכז שורות המא"זים מהרצפה, בס"מ — השורה העליונה והתחתונה */
   mcbCenterCm?: { top?: number; bottom?: number };
+  /** הגדרות סידור חזית הלוח. לא הוגדר = ברירות המחדל ב-model/front.ts */
+  front?: FrontOptions;
   root: Node;
+}
+
+export type MainVPos = 'top' | 'bottom';
+export type MainHPos = 'right' | 'center' | 'left';
+
+export interface FrontOptions {
+  /** שורת המפסק הראשי */
+  mainV?: MainVPos;
+  /** מיקום המפסק הראשי בשורה */
+  mainH?: MainHPos;
+  /** כל פחת (עם המא"זים שלו) פותח שורה חדשה */
+  groupPerRow?: boolean;
+  /** מגענים וממסרים בשורה נפרדת אחרי ההגנות */
+  controlsOwnRow?: boolean;
+  /** אחוז מקום פנוי מינימלי בהצעת גודל קופסה */
+  sparePct?: number;
 }
 
 export type DeviceType =
