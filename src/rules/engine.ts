@@ -231,15 +231,18 @@ export const selectivityRule: Rule = {
   },
 };
 
+/** זרם הקצר שכושר הניתוק צריך לעמוד בו: מה שהוזן, אחרת ברירת מחדל לפי מספר הפאזות */
+export function shortCircuitNeedKA(panel: Panel): number {
+  return panel.supply.shortCircuitKA ?? (panel.supply.phases === 3 ? L.defaultShortCircuitKA3P.value : L.defaultShortCircuitKA1P.value);
+}
+
 export const breakingCapacityRule: Rule = {
   id: 'breaking-capacity',
   title: he.rules['breaking-capacity'].title,
   severity: 'error',
   reference: null,
   check(panel) {
-    const need =
-      panel.supply.shortCircuitKA ??
-      (panel.supply.phases === 3 ? L.defaultShortCircuitKA3P.value : L.defaultShortCircuitKA1P.value);
+    const need = shortCircuitNeedKA(panel);
     const out: Issue[] = [];
     walk(panel.root, (n) => {
       if (n.kind !== 'device') return;

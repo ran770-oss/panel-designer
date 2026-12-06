@@ -1,6 +1,7 @@
 import type { Node } from '../model/types';
 import { canHaveChildren, circ, dev, findNode, listCircuits } from '../model/tree';
-import { findDevice } from '../catalog';
+import { findDevice, fitBreakingKA } from '../catalog';
+import { shortCircuitNeedKA } from '../rules/engine';
 import { he } from '../i18n/he';
 import { deviceShort, iso } from '../render/common';
 import { currentPanel, useStore } from './store';
@@ -63,7 +64,7 @@ export function TreeEditor({ issues }: { issues: Map<string, 'error' | 'warning'
     target &&
     addChild(
       target.id,
-      dev(findDevice('mcb', { poles: 1, ratingA: 16, curve: 'C' }), [
+      dev(fitBreakingKA(findDevice('mcb', { poles: 1, ratingA: 16, curve: 'C' }), shortCircuitNeedKA(panel)), [
         circ({ label: 'מעגל חדש', loadType: 'sockets', powerW: 1000, cable: { mm2: 2.5, cores: 3, lengthM: 15 }, phase: 'L1' }),
       ]),
     );

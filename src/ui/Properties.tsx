@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import type { CatalogItem, Circuit, Device, DeviceType, EnclosureItem, LoadType, Node, Panel, Provenance, Supply, SupplyType } from '../model/types';
 import { findNode } from '../model/tree';
-import { brands, deviceFromCatalog, enclosures, getCatalogItem, getEnclosure, itemLabel, itemsOf, seriesOf } from '../catalog';
+import { brands, breakingOptions, deviceFromCatalog, withBreakingKA, enclosures, getCatalogItem, getEnclosure, itemLabel, itemsOf, seriesOf } from '../catalog';
 import { iso } from '../render/common';
 import { operatingHeightLimits, refLabel } from '../rules/engine';
 import { ALL_METHODS, GROUPING_ROWS, conductorData, izFor } from '../rules/conductors';
@@ -113,12 +113,12 @@ function DeviceForm({ d, types, onChange }: { d: Device; types: DeviceType[]; on
       ) : null}
       {['mcb', 'mccb', 'mccb-rcd', 'rcbo'].includes(d.type) ? (
         <Field label={u.breaking} unit="kA">
-          <input
-            type="number"
-            placeholder="?"
-            value={d.breakingKA ?? ''}
-            onChange={(e) => onChange({ ...d, breakingKA: e.target.value === '' ? undefined : Number(e.target.value) })}
-          />
+          <select value={d.breakingKA ?? ''} onChange={(e) => e.target.value !== '' && onChange(withBreakingKA(d, Number(e.target.value)))}>
+            {d.breakingKA === undefined ? <option value="">?</option> : null}
+            {breakingOptions(d).map((k) => (
+              <option key={k} value={k}>{k}</option>
+            ))}
+          </select>
         </Field>
       ) : null}
       <Field label={u.modules}>
