@@ -2,6 +2,7 @@
  * מקבל הערות מכפתור "הערה" באפליקציה ורושם אותן בגיליון "הערות".
  * התקנה: ראו feedback/README.md.
  */
+const SPREADSHEET_ID = '1KOimtGbKyXAvgs5G2h0XYPHPe6wwx7uMBvHlC75UgQI';
 const SHEET = 'הערות';
 const COLS = [
   ['id', 'מזהה'],
@@ -24,7 +25,7 @@ const COLS = [
 ];
 
 function sheet_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
   let sh = ss.getSheetByName(SHEET);
   if (!sh) {
     sh = ss.insertSheet(SHEET, 0);

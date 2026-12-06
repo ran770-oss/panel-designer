@@ -15,7 +15,7 @@ https://docs.google.com/spreadsheets/d/1KOimtGbKyXAvgs5G2h0XYPHPe6wwx7uMBvHlC75U
 - גרסת האפליקציה, גודל המסך והדפדפן.
 
 ## חיבור (פעם אחת)
-1. לפתוח את הגיליון ולבחור **תוספים ← Apps Script** (Extensions ← Apps Script).
+1. **מחובר (6.12.2026):** פרויקט Apps Script נפרד בשם "מתכנן לוחות — קליטת הערות" (לא צמוד לגיליון; פותח אותו לפי SPREADSHEET_ID). להתקנה מחדש: לפתוח את https://script.google.com ולצור פרויקט חדש.
 2. למחוק את מה שיש בעורך ולהדביק את כל התוכן של `feedback/apps-script.gs`. לשמור (Ctrl+S).
 3. ללחוץ **פריסה ← פריסה חדשה** (Deploy ← New deployment). בגלגל השיניים לבחור **אפליקציית אינטרנט** (Web app).
    - הפעלה בתור (Execute as): **אני** (Me)
