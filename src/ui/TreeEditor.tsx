@@ -1,10 +1,13 @@
 import type { Node } from '../model/types';
-import { canHaveChildren, circ, dev, findNode, listCircuits } from '../model/tree';
+import { canHaveChildren, circ, dev, findNode, listCircuits, parallelSlot } from '../model/tree';
 import { findDevice, fitBreakingKA } from '../catalog';
 import { shortCircuitNeedKA } from '../rules/engine';
 import { he } from '../i18n/he';
 import { deviceShort, iso } from '../render/common';
 import { currentPanel, useStore } from './store';
+
+/** מפסקים שאפשר להזין מהם חלוקה */
+const FEEDERS = new Set(['mcb', 'mccb', 'mccb-rcd', 'rcbo', 'main-switch']);
 
 export function nodeSummary(n: Node): { title: string; meta: string } {
   switch (n.kind) {
@@ -56,28 +59,28 @@ export function TreeEditor({ issues }: { issues: Map<string, 'error' | 'warning'
   const { addChild, removeNode, duplicate, move } = useStore.getState();
   if (!panel) return null;
   const sel = selectedId ? findNode(panel.root, selectedId) : undefined;
-  const target = sel && canHaveChildren(sel) ? sel : undefined;
   const isRoot = sel?.id === panel.root.id;
   const three = panel.supply.phases === 3;
-
-  const addMcbCircuit = () =>
-    target &&
-    addChild(
-      target.id,
-      dev(fitBreakingKA(findDevice('mcb', { poles: 1, ratingA: 16, curve: 'C' }), shortCircuitNeedKA(panel)), [
-        circ({ label: 'מעגל חדש', loadType: 'sockets', powerW: 1000, cable: { mm2: 2.5, cores: 3, lengthM: 15 }, phase: 'L1' }),
-      ]),
-    );
-  const addRcd = () => target && addChild(target.id, dev(findDevice('rcd', { poles: three ? 4 : 2, ratingA: 40, rcdmA: 30, rcdType: 'A' })));
-  const addCircuit = () =>
-    target && addChild(target.id, circ({ label: 'מעגל חדש', loadType: 'other', powerW: 500, cable: { mm2: 2.5, cores: 3, lengthM: 10 }, phase: 'L1' }));
+  // הוספה תמיד במקביל: ליד המפסק שנבחר, או כבן נוסף של פחת/ראשי (בלי בחירה — מתחת לראשי)
+  const slot = parallelSlot(panel.root, sel?.id ?? panel.root.id);
+  const put = (node: Node) => slot && addChild(slot.parentId, node, slot.index);
+  const newMcb = () =>
+    dev(fitBreakingKA(findDevice('mcb', { poles: 1, ratingA: 16, curve: 'C' }), shortCircuitNeedKA(panel)), [
+      circ({ label: 'מעגל חדש', loadType: 'sockets', powerW: 1000, cable: { mm2: 2.5, cores: 3, lengthM: 15 }, phase: 'L1' }),
+    ]);
+  const newCircuit = () => circ({ label: 'מעגל חדש', loadType: 'other', powerW: 500, cable: { mm2: 2.5, cores: 3, lengthM: 10 }, phase: 'L1' });
+  // מעגל נוסף על אותו מפסק: ליד המעגל שנבחר, או בתוך המפסק שנבחר
+  const circuitSlot = sel?.kind === 'circuit' ? parallelSlot(panel.root, sel.id) : sel && canHaveChildren(sel) ? { parentId: sel.id } : undefined;
+  // חלוקה: מפסקים שמוזנים מהמא"ז / המאמ"ת שנבחר (בטור מתחתיו)
+  const feeder = sel?.kind === 'device' && FEEDERS.has(sel.device.type) ? sel : undefined;
 
   return (
     <div className="tree-editor">
       <div className="toolbar">
-        <button disabled={!target} onClick={addMcbCircuit}>{he.ui.addMcbCircuit}</button>
-        <button disabled={!target} onClick={addRcd}>{he.ui.addRcd}</button>
-        <button disabled={!target} onClick={addCircuit}>{he.ui.addCircuit}</button>
+        <button disabled={!slot} onClick={() => put(newMcb())}>{he.ui.addMcbCircuit}</button>
+        <button disabled={!slot} onClick={() => put(dev(findDevice('rcd', { poles: three ? 4 : 2, ratingA: 40, rcdmA: 30, rcdType: 'A' })))}>{he.ui.addRcd}</button>
+        <button disabled={!circuitSlot} onClick={() => circuitSlot && addChild(circuitSlot.parentId, newCircuit(), circuitSlot.index)}>{he.ui.addCircuit}</button>
+        <button disabled={!feeder} title={he.ui.addSubDistHint} onClick={() => feeder && addChild(feeder.id, newMcb())}>{he.ui.addSubDist}</button>
       </div>
       <div className="toolbar secondary">
         <button disabled={!sel || isRoot} onClick={() => sel && move(sel.id, -1)} title={he.ui.up}>▲</button>

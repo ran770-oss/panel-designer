@@ -218,6 +218,8 @@ export const he = {
     addCircuit: '+ מעגל',
     addMcbCircuit: '+ מא"ז ומעגל',
     addRcd: '+ פחת',
+    addSubDist: '+ חלוקה מהמפסק',
+    addSubDistHint: 'מוסיף מא"ז ומעגל שמוזנים מהמא"ז / המאמ"ת שנבחר (חלוקה בטור מתחתיו)',
     addGroup: '+ קבוצה',
     remove: 'מחיקה',
     duplicate: 'שכפול',

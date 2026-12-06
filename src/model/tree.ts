@@ -80,6 +80,36 @@ export function removeNode(root: Node, id: string): Node {
   });
 }
 
+/** מפסק סופי: מגן על מעגלים בלבד (לא מזין רכיבים אחרים) */
+const FINAL = new Set(['mcb', 'rcbo', 'mccb', 'mccb-rcd', 'contactor']);
+export function isFinalBreaker(n: Node): boolean {
+  return n.kind === 'device' && FINAL.has(n.device.type) && n.children.every((c) => c.kind === 'circuit');
+}
+
+/**
+ * היכן להוסיף מפסק/פחת חדש — תמיד במקביל:
+ * מעגל או מפסק סופי נבחרו → ליד אותו מפסק (אח שלו, מיד אחריו);
+ * פחת / ראשי / קבוצה / מפסק מזין → כבן נוסף שלו, במקביל לבנים הקיימים.
+ */
+export function parallelSlot(root: Node, selId: string): { parentId: string; index?: number } | undefined {
+  const sel = findNode(root, selId);
+  if (!sel) return undefined;
+  let anchor: Node = sel;
+  let anc = ancestorsOf(root, selId);
+  if (sel.kind === 'circuit') {
+    const prot = anc.at(-1);
+    if (!prot) return undefined;
+    if (!isFinalBreaker(prot)) return { parentId: prot.id, index: childrenOf(prot).indexOf(sel) + 1 };
+    anchor = prot;
+    anc = anc.slice(0, -1);
+  }
+  if (anchor.id !== root.id && isFinalBreaker(anchor)) {
+    const parent = anc.at(-1);
+    if (parent && canHaveChildren(parent)) return { parentId: parent.id, index: childrenOf(parent).indexOf(anchor) + 1 };
+  }
+  return canHaveChildren(anchor) ? { parentId: anchor.id } : undefined;
+}
+
 /** הזזת צומת למעלה/למטה בין אחיו */
 export function moveSibling(root: Node, id: string, delta: -1 | 1): Node {
   return mapTree(root, (n) => {

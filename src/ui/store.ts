@@ -32,7 +32,7 @@ export interface AppState {
   acceptTerms(): void;
 
   updateNode(id: string, fn: (n: Node) => Node): void;
-  addChild(parentId: string, child: Node): void;
+  addChild(parentId: string, child: Node, index?: number): void;
   removeNode(id: string): void;
   duplicate(id: string): void;
   move(id: string, delta: -1 | 1): void;
