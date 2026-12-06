@@ -1,0 +1,9 @@
+{
+  "description": "ספים כלליים לבדיקות. ערכים לא מאומתים.",
+  "values": {
+    "demandFactor": { "value": 0.6, "verified": false, "note": "מקדם ביקוש לסכום העומסים מול גודל החיבור" },
+    "phaseImbalanceMaxPct": { "value": 20, "verified": false, "note": "סטייה מקסימלית מהממוצע בין פאזות" },
+    "defaultShortCircuitKA1P": { "value": 6, "verified": false, "note": "זרם קצר משוער ברירת מחדל, חיבור חד-פאזי" },
+    "defaultShortCircuitKA3P": { "value": 10, "verified": false, "note": "זרם קצר משוער ברירת מחדל, חיבור תלת-פאזי" }
+  }
+}

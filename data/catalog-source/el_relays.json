@@ -1,0 +1,74 @@
+[
+ {
+  "id": "Schneider|Vigirex_RH99",
+  "category": "EL_RELAY",
+  "category_he": "ממסר פחת חיצוני + טבעת",
+  "brand": "Schneider",
+  "series": "Vigirex / VigiPacT RH99",
+  "sku": "RH99P (פנל) / RH99M (DIN)",
+  "idn_settings_ma": [
+   30,
+   "…",
+   30000
+  ],
+  "idn_steps": 9,
+  "delay": "מיידי עד 4.5 שנ' (9 מצבים)",
+  "rcd_type": "A",
+  "supply": "220–240VAC (ועוד)",
+  "verified": true,
+  "source": "https://shop.tecogrp.com/?p=172862",
+  "note": "דורש טבעת (toroid) תואמת + סליל ניתוק (MX/MN) במפסק. מתאים לכל מפסק ראשי עד 630A ומעלה."
+ },
+ {
+  "id": "Schneider|Vigirex_DIN",
+  "category": "EL_RELAY",
+  "category_he": "ממסר פחת חיצוני + טבעת",
+  "brand": "Schneider",
+  "series": "Vigirex DIN",
+  "sku": "56173 / 56174 / 56175",
+  "idn_settings_ma": [
+   30,
+   "…",
+   30000
+  ],
+  "idn_steps": null,
+  "delay": "מיידי עד 4.5 שנ'",
+  "rcd_type": "A",
+  "supply": "220–240 / 380–415 / 440–525VAC",
+  "verified": true,
+  "source": "https://clipsal.com/faq/fa269701",
+  "note": "מק\"ט לפי מתח הזנה."
+ },
+ {
+  "id": "Schneider|Vigirex_RH10_RH21",
+  "category": "EL_RELAY",
+  "category_he": "ממסר פחת חיצוני + טבעת",
+  "brand": "Schneider",
+  "series": "Vigirex RH10 / RH21",
+  "sku": null,
+  "idn_settings_ma": null,
+  "idn_steps": null,
+  "delay": "RH10 מיידי; RH21 לאמת",
+  "rcd_type": "A",
+  "supply": null,
+  "verified": false,
+  "source": "https://clipsal.com/faq/fa269701",
+  "note": "RH10 = רגישות קבועה (30mA/300mA וכו'). ערכים לאמת."
+ },
+ {
+  "id": "Hager|EL_relays",
+  "category": "EL_RELAY",
+  "category_he": "ממסר פחת חיצוני + טבעת",
+  "brand": "Hager",
+  "series": "Earth leakage relays + toroids",
+  "sku": null,
+  "idn_settings_ma": null,
+  "idn_steps": null,
+  "delay": "מתכוונן (בחלק מהדגמים)",
+  "rcd_type": null,
+  "supply": null,
+  "verified": false,
+  "source": "https://hager.com/au/products/main-switchgear/earth-leakage-relays-and-toroids",
+  "note": "קיים בסדרה; מפרט מלא לא נמצא."
+ }
+]

@@ -1,0 +1,482 @@
+{
+ "id": "house-3p",
+ "title": "בית פרטי תלת-פאזי",
+ "description": "3×40A, כיריים תלת-פאזיות, 13 מעגלים",
+ "panel": {
+  "id": "house-3p",
+  "name": "לוח ראשי – בית פרטי",
+  "location": "כניסה לדירה",
+  "supply": {
+   "type": "grid",
+   "phases": 3,
+   "connectionSizeA": 40,
+   "voltage": 400
+  },
+  "earthing": "TN-C-S",
+  "dwelling": true,
+  "enclosure": {
+   "rows": 3,
+   "modulesPerRow": 18
+  },
+  "root": {
+   "id": "n_mwn6z1yk25y5dv",
+   "kind": "device",
+   "device": {
+    "catalogId": "Schneider|Acti9_iC60H|3P|C40",
+    "type": "mcb",
+    "poles": 3,
+    "ratingA": 40,
+    "curve": "C",
+    "breakingKA": 10,
+    "modules": 3
+   },
+   "children": [
+    {
+     "id": "n_mwn6z1yjzpia9",
+     "kind": "device",
+     "device": {
+      "catalogId": "schneider-spd-4p",
+      "type": "spd",
+      "poles": 4,
+      "ratingA": 0,
+      "modules": 4
+     },
+     "children": []
+    },
+    {
+     "id": "n_mwn6z1yk1ofdz0",
+     "kind": "device",
+     "device": {
+      "catalogId": "Schneider|Acti9_iID|4P|40A|30mA|A",
+      "type": "rcd",
+      "poles": 4,
+      "ratingA": 40,
+      "rcdmA": 30,
+      "rcdType": "A",
+      "modules": 4
+     },
+     "children": [
+      {
+       "id": "n_mwn6z1yj12f9o7",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|B10",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 10,
+        "curve": "B",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yj108q6a",
+         "kind": "circuit",
+         "circuit": {
+          "label": "תאורה – קומת קרקע",
+          "loadType": "lighting",
+          "powerW": 500,
+          "cable": {
+           "mm2": 1.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yj11v7xy"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yj151s97",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|B10",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 10,
+        "curve": "B",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yj13alj8",
+         "kind": "circuit",
+         "circuit": {
+          "label": "תאורה – קומה א׳",
+          "loadType": "lighting",
+          "powerW": 500,
+          "cable": {
+           "mm2": 1.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L2",
+          "id": "cir_mwn6z1yj14h2cz"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yj1869hj",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|B10",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 10,
+        "curve": "B",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yj16up1j",
+         "kind": "circuit",
+         "circuit": {
+          "label": "תאורת חוץ",
+          "loadType": "lighting",
+          "powerW": 400,
+          "cable": {
+           "mm2": 1.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L3",
+          "id": "cir_mwn6z1yj17al78"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk1bb3jh",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk19awn7",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – סלון",
+          "loadType": "sockets",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yk1a5uuf"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk1ebg9c",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk1cln83",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – מטבח",
+          "loadType": "sockets",
+          "powerW": 2000,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L2",
+          "id": "cir_mwn6z1yk1dz6ie"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk1hmj2s",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk1fhu5x",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – חדרים",
+          "loadType": "sockets",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L3",
+          "id": "cir_mwn6z1yk1g1k8c"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk1kzd07",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk1induu",
+         "kind": "circuit",
+         "circuit": {
+          "label": "מכונת כביסה",
+          "loadType": "washer",
+          "powerW": 2000,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yk1jyynl"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk1n9gka",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk1lrdly",
+         "kind": "circuit",
+         "circuit": {
+          "label": "דוד מים",
+          "loadType": "water-heater",
+          "powerW": 2500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L3",
+          "id": "cir_mwn6z1yk1mqwgc"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n_mwn6z1yk24l4qe",
+     "kind": "device",
+     "device": {
+      "catalogId": "Schneider|Acti9_iID|4P|40A|30mA|A",
+      "type": "rcd",
+      "poles": 4,
+      "ratingA": 40,
+      "rcdmA": 30,
+      "rcdType": "A",
+      "modules": 4
+     },
+     "children": [
+      {
+       "id": "n_mwn6z1yk1rvi1q",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk1pxymt",
+         "kind": "circuit",
+         "circuit": {
+          "label": "מזגן סלון",
+          "loadType": "ac",
+          "powerW": 2000,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L2",
+          "id": "cir_mwn6z1yk1qbbrr"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk1utr76",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk1sb1xt",
+         "kind": "circuit",
+         "circuit": {
+          "label": "מזגן הורים",
+          "loadType": "ac",
+          "powerW": 1200,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L3",
+          "id": "cir_mwn6z1yk1tsdyg"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk1x64gs",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk1v5khs",
+         "kind": "circuit",
+         "circuit": {
+          "label": "מזגן ילדים",
+          "loadType": "ac",
+          "powerW": 1200,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yk1wnv02"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk20zawp",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk1y9rdf",
+         "kind": "circuit",
+         "circuit": {
+          "label": "תנור אפייה",
+          "loadType": "oven",
+          "powerW": 2500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L2",
+          "id": "cir_mwn6z1yk1zu0n5"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk23i987",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|3P|C16",
+        "type": "mcb",
+        "poles": 3,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 3
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk21rv27",
+         "kind": "circuit",
+         "circuit": {
+          "label": "כיריים אינדוקציה",
+          "loadType": "cooktop",
+          "powerW": 7000,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 5,
+           "lengthM": 10
+          },
+          "phase": "L123",
+          "id": "cir_mwn6z1yk22gw3g"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

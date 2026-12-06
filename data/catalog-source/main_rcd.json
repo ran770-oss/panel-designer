@@ -1,0 +1,507 @@
+[
+ {
+  "id": "Schneider|ComPacT_NSX100–250|Vigi_ME|16–250|",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "Schneider",
+  "breaker_series": "ComPacT NSX100–250",
+  "rcd_module": "Vigi ME",
+  "frame_a": [
+   100,
+   160,
+   250
+  ],
+  "rating_a": "16–250",
+  "poles": [
+   3,
+   4
+  ],
+  "idn_settings_ma": [
+   300
+  ],
+  "delay_settings_ms": [
+   0
+  ],
+  "rcd_type": "A",
+  "sku": null,
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://www.se.com/sa/en/faqs/FA229927/",
+  "note": "רגישות קבועה (לא מתכוונן)."
+ },
+ {
+  "id": "Schneider|ComPacT_NSX100–250|Vigi_MH_/_VigiPacT|16–250|LV429491_(NSX100/160_4P)",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "Schneider",
+  "breaker_series": "ComPacT NSX100–250",
+  "rcd_module": "Vigi MH / VigiPacT",
+  "frame_a": [
+   100,
+   160,
+   250
+  ],
+  "rating_a": "16–250",
+  "poles": [
+   3,
+   4
+  ],
+  "idn_settings_ma": [
+   30,
+   100,
+   300,
+   500,
+   1000,
+   3000,
+   10000,
+   30000
+  ],
+  "delay_settings_ms": [
+   0,
+   60,
+   150,
+   310
+  ],
+  "rcd_type": "A (≤3A) / AC (10–30A)",
+  "sku": "LV429491 (NSX100/160 4P)",
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://docs.rs-online.com/4348/A700000012307802.pdf",
+  "note": "VigiPacT החדש: 30mA–30A. MH הישן: 0.03–10A."
+ },
+ {
+  "id": "Schneider|ComPacT_NSX400–630|Vigi_MB_/_VigiPacT|250–630|LV432455_(MB_3P)",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "Schneider",
+  "breaker_series": "ComPacT NSX400–630",
+  "rcd_module": "Vigi MB / VigiPacT",
+  "frame_a": [
+   400,
+   630
+  ],
+  "rating_a": "250–630",
+  "poles": [
+   3,
+   4
+  ],
+  "idn_settings_ma": [
+   30,
+   300,
+   1000,
+   3000,
+   10000,
+   30000
+  ],
+  "delay_settings_ms": [
+   0,
+   60,
+   150,
+   310
+  ],
+  "rcd_type": "A",
+  "sku": "LV432455 (MB 3P)",
+  "dims_mm_whd": [
+   140,
+   355,
+   110
+  ],
+  "price_ils": null,
+  "verified": true,
+  "source": "https://plc-direct.com/products/lv432455",
+  "note": "MB הישן: 300mA–30A. VigiPacT החדש מתחיל מ-30mA. מידות = מפסק+מודול."
+ },
+ {
+  "id": "ABB|Tmax_XT1|RC_Inst|16–160|1SDA067122R1_(RC_Inst_HV_XT1_3P)",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "ABB",
+  "breaker_series": "Tmax XT1",
+  "rcd_module": "RC Inst",
+  "frame_a": [
+   160
+  ],
+  "rating_a": "16–160",
+  "poles": [
+   3,
+   4
+  ],
+  "idn_settings_ma": null,
+  "delay_settings_ms": [
+   0
+  ],
+  "rcd_type": "A/AC — לאמת",
+  "sku": "1SDA067122R1 (RC Inst HV XT1 3P)",
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://sacchi.it/static/pim/hlr-system/ABB/MD22_BMECAT_20240410/EL1SDA067122R1.pdf",
+  "note": "RC Inst = מיידי. ערכי רגישות לאמת מהקטלוג."
+ },
+ {
+  "id": "ABB|Tmax_XT3|RC_Inst_/_RC_Sel_/_RC_B_Type|63–250|1SDA067130R1_(RC_Sel_XT3_4P)",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "ABB",
+  "breaker_series": "Tmax XT3",
+  "rcd_module": "RC Inst / RC Sel / RC B Type",
+  "frame_a": [
+   250
+  ],
+  "rating_a": "63–250",
+  "poles": [
+   3,
+   4
+  ],
+  "idn_settings_ma": null,
+  "delay_settings_ms": null,
+  "rcd_type": "A / B",
+  "sku": "1SDA067130R1 (RC Sel XT3 4P)",
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://uk.rs-online.com/web/p/circuit-breaker-accessories/2320242",
+  "note": "ערכי רגישות והשהיה לאמת."
+ },
+ {
+  "id": "ABB|Tmax_XT2|RC_Sel|עד_160|",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "ABB",
+  "breaker_series": "Tmax XT2",
+  "rcd_module": "RC Sel",
+  "frame_a": [
+   160
+  ],
+  "rating_a": "עד 160",
+  "poles": [
+   4
+  ],
+  "idn_settings_ma": null,
+  "delay_settings_ms": null,
+  "rcd_type": "A",
+  "sku": null,
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://storage.electrika.com/flips/1010-tmax-mccb-15/files/assets/basic-html/page-9.html",
+  "note": "RC Sel = סלקטיבי עם השהיה מתכווננת."
+ },
+ {
+  "id": "ABB|Tmax_XT4|RC_Sel|עד_250|1SDA067131R1_(RC_Sel_XT4_4P)",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "ABB",
+  "breaker_series": "Tmax XT4",
+  "rcd_module": "RC Sel",
+  "frame_a": [
+   250
+  ],
+  "rating_a": "עד 250",
+  "poles": [
+   4
+  ],
+  "idn_settings_ma": null,
+  "delay_settings_ms": null,
+  "rcd_type": "A",
+  "sku": "1SDA067131R1 (RC Sel XT4 4P)",
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://sacchi.it/static/pim/hlr-system/ABB/MD22_BMECAT_20240410/EL1SDA067131R1.PDF",
+  "note": "ערכי רגישות לאמת."
+ },
+ {
+  "id": "ABB|Tmax_T5|RC_Sel|320–630|",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "ABB",
+  "breaker_series": "Tmax T5",
+  "rcd_module": "RC Sel",
+  "frame_a": [
+   400,
+   630
+  ],
+  "rating_a": "320–630",
+  "poles": [
+   4
+  ],
+  "idn_settings_ma": null,
+  "delay_settings_ms": null,
+  "rcd_type": "A",
+  "sku": null,
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://storage.electrika.com/flips/1010-tmax-mccb-15/files/assets/basic-html/page-9.html",
+  "note": "ל-T5 קיים RC Sel; מעל זה — RCQ חיצוני (ראה ממסרים)."
+ },
+ {
+  "id": "Chint|NM8NL-125|מובנה_(RCD1)|16–125|",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "Chint",
+  "breaker_series": "NM8NL-125",
+  "rcd_module": "מובנה (RCD1)",
+  "frame_a": [
+   125
+  ],
+  "rating_a": "16–125",
+  "poles": [
+   3,
+   4
+  ],
+  "idn_settings_ma": [
+   30,
+   100,
+   300,
+   1000
+  ],
+  "delay_settings_ms": null,
+  "rcd_type": "AC (ברירת מחדל) / A",
+  "sku": null,
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://baa.vn/document/nm8nl-series-chint-bo-ngat-mach-7765-catalog.pdf",
+  "note": "RCD1: 0.03-0.1-0.3-1A מתכוונן. ב-125/250 גם RCD2: 0.05-0.2-0.5-2A. בגרסה תרמו-מגנטית מקסימום 500A."
+ },
+ {
+  "id": "Chint|NM8NL-250|מובנה_(RCD1)|32–250|",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "Chint",
+  "breaker_series": "NM8NL-250",
+  "rcd_module": "מובנה (RCD1)",
+  "frame_a": [
+   250
+  ],
+  "rating_a": "32–250",
+  "poles": [
+   3,
+   4
+  ],
+  "idn_settings_ma": [
+   30,
+   100,
+   300,
+   1000
+  ],
+  "delay_settings_ms": null,
+  "rcd_type": "AC (ברירת מחדל) / A",
+  "sku": null,
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://baa.vn/document/nm8nl-series-chint-bo-ngat-mach-7765-catalog.pdf",
+  "note": "RCD1: 0.03-0.1-0.3-1A מתכוונן. ב-125/250 גם RCD2: 0.05-0.2-0.5-2A. בגרסה תרמו-מגנטית מקסימום 500A."
+ },
+ {
+  "id": "Chint|NM8NL-400|מובנה_(RCD1)|250–400|",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "Chint",
+  "breaker_series": "NM8NL-400",
+  "rcd_module": "מובנה (RCD1)",
+  "frame_a": [
+   400
+  ],
+  "rating_a": "250–400",
+  "poles": [
+   3,
+   4
+  ],
+  "idn_settings_ma": [
+   30,
+   100,
+   300,
+   1000
+  ],
+  "delay_settings_ms": null,
+  "rcd_type": "AC (ברירת מחדל) / A",
+  "sku": null,
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://baa.vn/document/nm8nl-series-chint-bo-ngat-mach-7765-catalog.pdf",
+  "note": "RCD1: 0.03-0.1-0.3-1A מתכוונן. ב-125/250 גם RCD2: 0.05-0.2-0.5-2A. בגרסה תרמו-מגנטית מקסימום 500A."
+ },
+ {
+  "id": "Chint|NM8NL-630|מובנה_(RCD1)|400–500_(TM)|",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "Chint",
+  "breaker_series": "NM8NL-630",
+  "rcd_module": "מובנה (RCD1)",
+  "frame_a": [
+   630
+  ],
+  "rating_a": "400–500 (TM)",
+  "poles": [
+   3,
+   4
+  ],
+  "idn_settings_ma": [
+   30,
+   100,
+   300,
+   1000
+  ],
+  "delay_settings_ms": null,
+  "rcd_type": "AC (ברירת מחדל) / A",
+  "sku": null,
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://baa.vn/document/nm8nl-series-chint-bo-ngat-mach-7765-catalog.pdf",
+  "note": "RCD1: 0.03-0.1-0.3-1A מתכוונן. ב-125/250 גם RCD2: 0.05-0.2-0.5-2A. בגרסה תרמו-מגנטית מקסימום 500A."
+ },
+ {
+  "id": "Hager|h3_x160|פחת_קבוע|16–160|",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "Hager",
+  "breaker_series": "h3 x160",
+  "rcd_module": "פחת קבוע",
+  "frame_a": [
+   160
+  ],
+  "rating_a": "16–160",
+  "poles": [
+   4
+  ],
+  "idn_settings_ma": [
+   300
+  ],
+  "delay_settings_ms": null,
+  "rcd_type": "A (חסינות מוגברת)",
+  "sku": null,
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://hoangphuong.com.vn/userdata2/6725/wp-content/uploads/2020/06/mccb-hager-h3.pdf",
+  "note": "גרסה קבועה 300mA."
+ },
+ {
+  "id": "Hager|h3_x160|HBA160H_/_HBA161H|160|HBA160H_(3P),_HBA161H_(4P)",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "Hager",
+  "breaker_series": "h3 x160",
+  "rcd_module": "HBA160H / HBA161H",
+  "frame_a": [
+   160
+  ],
+  "rating_a": "160",
+  "poles": [
+   3,
+   4
+  ],
+  "idn_settings_ma": null,
+  "delay_settings_ms": "מתכוונן",
+  "rcd_type": "A",
+  "sku": "HBA160H (3P), HBA161H (4P)",
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://hager.com/uk/products/h/hht161jr-mccb-h3-p250-lsi-4x160a-25ka",
+  "note": "בלוק פחת אלקטרוני, רגישות והשהיה מתכווננות — ערכים לאמת."
+ },
+ {
+  "id": "Hager|h3_x250|HBB161H_/_HBB251H|160_/_250|HBB161H_(160A),_HBB251H_(250A)",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "Hager",
+  "breaker_series": "h3 x250",
+  "rcd_module": "HBB161H / HBB251H",
+  "frame_a": [
+   160,
+   250
+  ],
+  "rating_a": "160 / 250",
+  "poles": [
+   4
+  ],
+  "idn_settings_ma": null,
+  "delay_settings_ms": "מתכוונן",
+  "rcd_type": "A",
+  "sku": "HBB161H (160A), HBB251H (250A)",
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://hager.com/in/catalogue/products/hht160lr-mccb-h3-p250-lsig-3x160a-25ka",
+  "note": "ערכי רגישות לאמת."
+ },
+ {
+  "id": "Hager|h3+_P250|HBT160H|160|HBT160H",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "Hager",
+  "breaker_series": "h3+ P250",
+  "rcd_module": "HBT160H",
+  "frame_a": [
+   160
+  ],
+  "rating_a": "160",
+  "poles": [
+   4
+  ],
+  "idn_settings_ma": [
+   30,
+   100,
+   300,
+   500,
+   1000,
+   3000,
+   6000
+  ],
+  "delay_settings_ms": [
+   0,
+   60,
+   150,
+   300,
+   500,
+   1000
+  ],
+  "rcd_type": "A",
+  "sku": "HBT160H",
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://www.omnical.co/products/hager/hbt160h/4128069",
+  "note": "30mA–6A מתכוונן. רשימת ערכי ביניים ברגישות — לאמת; ההשהיות מאומתות."
+ },
+ {
+  "id": "Hager|h3+_P630|HBW400H|400|HBW400H",
+  "category": "MCCB_RCD",
+  "category_he": "מפסק ראשי משולב פחת",
+  "brand": "Hager",
+  "breaker_series": "h3+ P630",
+  "rcd_module": "HBW400H",
+  "frame_a": [
+   400
+  ],
+  "rating_a": "400",
+  "poles": [
+   4
+  ],
+  "idn_settings_ma": [
+   100,
+   300,
+   500,
+   1000,
+   3000,
+   10000
+  ],
+  "delay_settings_ms": null,
+  "rcd_type": "A",
+  "sku": "HBW400H",
+  "dims_mm_whd": null,
+  "price_ils": null,
+  "verified": true,
+  "source": "https://hager.com/intl-en/catalogue/information/hbw400h-rcd-add-on-p630-4p-400a-idn-adj",
+  "note": "ל-630A — לבדוק דגם מקביל (HBW630H?) מול היבואן."
+ }
+]

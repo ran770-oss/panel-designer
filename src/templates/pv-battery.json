@@ -1,0 +1,319 @@
+{
+ "id": "pv-battery",
+ "title": "סולארי וסוללה",
+ "description": "ממיר 15kW וסוללה 10kWh",
+ "panel": {
+  "id": "pv-battery",
+  "name": "לוח עם סולארי וסוללה",
+  "location": "כניסה לדירה",
+  "supply": {
+   "type": "grid",
+   "phases": 3,
+   "connectionSizeA": 40,
+   "voltage": 400
+  },
+  "earthing": "TN-C-S",
+  "dwelling": true,
+  "enclosure": {
+   "rows": 3,
+   "modulesPerRow": 18
+  },
+  "root": {
+   "id": "n_mwn6z1ym4j5fsq",
+   "kind": "device",
+   "device": {
+    "catalogId": "Schneider|Acti9_iC60H|3P|C40",
+    "type": "mcb",
+    "poles": 3,
+    "ratingA": 40,
+    "curve": "C",
+    "breakingKA": 10,
+    "modules": 3
+   },
+   "children": [
+    {
+     "id": "n_mwn6z1yl3sih2y",
+     "kind": "device",
+     "device": {
+      "catalogId": "schneider-spd-4p",
+      "type": "spd",
+      "poles": 4,
+      "ratingA": 0,
+      "modules": 4
+     },
+     "children": []
+    },
+    {
+     "id": "n_mwn6z1ym4bdjdr",
+     "kind": "device",
+     "device": {
+      "catalogId": "Schneider|Acti9_iID|4P|40A|30mA|A",
+      "type": "rcd",
+      "poles": 4,
+      "ratingA": 40,
+      "rcdmA": 30,
+      "rcdType": "A",
+      "modules": 4
+     },
+     "children": [
+      {
+       "id": "n_mwn6z1yl3v86k9",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|B10",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 10,
+        "curve": "B",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yl3te91j",
+         "kind": "circuit",
+         "circuit": {
+          "label": "תאורה",
+          "loadType": "lighting",
+          "powerW": 600,
+          "cable": {
+           "mm2": 1.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yl3upce2"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1ym3yhs8z",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym3weok9",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – סלון",
+          "loadType": "sockets",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L2",
+          "id": "cir_mwn6z1ym3x7stl"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1ym419adv",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym3z4cqp",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – מטבח",
+          "loadType": "sockets",
+          "powerW": 2000,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L3",
+          "id": "cir_mwn6z1ym40bsw8"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1ym44ryzl",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym42mlce",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – חדרים",
+          "loadType": "sockets",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L3",
+          "id": "cir_mwn6z1ym438cbv"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1ym47vq8r",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym45ma5i",
+         "kind": "circuit",
+         "circuit": {
+          "label": "מזגן סלון",
+          "loadType": "ac",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L2",
+          "id": "cir_mwn6z1ym46ri1r"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1ym4a4agd",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym4823wa",
+         "kind": "circuit",
+         "circuit": {
+          "label": "דוד מים",
+          "loadType": "water-heater",
+          "powerW": 2500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1ym49p3xe"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n_mwn6z1ym4ieill",
+     "kind": "group",
+     "topology": "parallel",
+     "children": [
+      {
+       "id": "n_mwn6z1ym4es3ne",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|3P|C25",
+        "type": "mcb",
+        "poles": 3,
+        "ratingA": 25,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 3
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym4c1730",
+         "kind": "circuit",
+         "circuit": {
+          "label": "ממיר סולארי 15kW",
+          "loadType": "pv-inverter",
+          "powerW": 15000,
+          "cable": {
+           "mm2": 6,
+           "cores": 5,
+           "lengthM": 30
+          },
+          "phase": "L123",
+          "id": "cir_mwn6z1ym4dx072"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1ym4hw2bw",
+       "kind": "device",
+       "device": {
+        "catalogId": "Schneider|Acti9_iC60H|3P|C20",
+        "type": "mcb",
+        "poles": 3,
+        "ratingA": 20,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 3
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym4fwbx9",
+         "kind": "circuit",
+         "circuit": {
+          "label": "ממיר סוללות 10kWh",
+          "loadType": "battery-inverter",
+          "powerW": 5000,
+          "cable": {
+           "mm2": 4,
+           "cores": 5,
+           "lengthM": 5
+          },
+          "phase": "L123",
+          "id": "cir_mwn6z1ym4guyv2"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

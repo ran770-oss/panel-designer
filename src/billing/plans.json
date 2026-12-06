@@ -1,0 +1,10 @@
+{
+  "billingEnabled": false,
+  "trialDays": 30,
+  "plans": {
+    "trial": { "title": "חודש ניסיון", "cleanExport": true, "maxPanels": null, "priceILS": 0 },
+    "free": { "title": "חינמי", "cleanExport": false, "maxPanels": null, "priceILS": 0 },
+    "perPlan": { "title": "לפי תוכנית", "cleanExport": true, "maxPanels": null, "priceILS": 25, "per": "export" },
+    "subscription": { "title": "מנוי", "cleanExport": true, "maxPanels": null, "priceILS": 45, "per": "month" }
+  }
+}

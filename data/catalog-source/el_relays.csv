@@ -1,0 +1,5 @@
+﻿id,category,category_he,brand,series,sku,idn_settings_ma,idn_steps,delay,rcd_type,supply,verified,source,note
+Schneider|Vigirex_RH99,EL_RELAY,ממסר פחת חיצוני + טבעת,Schneider,Vigirex / VigiPacT RH99,RH99P (פנל) / RH99M (DIN),"[30, ""…"", 30000]",9,מיידי עד 4.5 שנ' (9 מצבים),A,220–240VAC (ועוד),True,https://shop.tecogrp.com/?p=172862,דורש טבעת (toroid) תואמת + סליל ניתוק (MX/MN) במפסק. מתאים לכל מפסק ראשי עד 630A ומעלה.
+Schneider|Vigirex_DIN,EL_RELAY,ממסר פחת חיצוני + טבעת,Schneider,Vigirex DIN,56173 / 56174 / 56175,"[30, ""…"", 30000]",,מיידי עד 4.5 שנ',A,220–240 / 380–415 / 440–525VAC,True,https://clipsal.com/faq/fa269701,"מק""ט לפי מתח הזנה."
+Schneider|Vigirex_RH10_RH21,EL_RELAY,ממסר פחת חיצוני + טבעת,Schneider,Vigirex RH10 / RH21,,,,RH10 מיידי; RH21 לאמת,A,,False,https://clipsal.com/faq/fa269701,RH10 = רגישות קבועה (30mA/300mA וכו'). ערכים לאמת.
+Hager|EL_relays,EL_RELAY,ממסר פחת חיצוני + טבעת,Hager,Earth leakage relays + toroids,,,,מתכוונן (בחלק מהדגמים),,,False,https://hager.com/au/products/main-switchgear/earth-leakage-relays-and-toroids,קיים בסדרה; מפרט מלא לא נמצא.

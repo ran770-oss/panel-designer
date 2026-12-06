@@ -1,0 +1,296 @@
+{
+ "id": "ev-charger",
+ "title": "עמדת טעינה לרכב",
+ "description": "11kW על פחת נפרד מסוג A",
+ "panel": {
+  "id": "ev-charger",
+  "name": "לוח עם עמדת טעינה",
+  "location": "חניה",
+  "supply": {
+   "type": "grid",
+   "phases": 3,
+   "connectionSizeA": 40,
+   "voltage": 400
+  },
+  "earthing": "TN-C-S",
+  "dwelling": true,
+  "enclosure": {
+   "rows": 3,
+   "modulesPerRow": 18
+  },
+  "root": {
+   "id": "n_mwn6z1ym5890o8",
+   "kind": "device",
+   "device": {
+    "catalogId": "Hager|NBN_/_NCN_/_NDN|3P|C40",
+    "type": "mcb",
+    "poles": 3,
+    "ratingA": 40,
+    "curve": "C",
+    "breakingKA": 10,
+    "modules": 3
+   },
+   "children": [
+    {
+     "id": "n_mwn6z1ym4k1fdy",
+     "kind": "device",
+     "device": {
+      "catalogId": "hager-spd-4p",
+      "type": "spd",
+      "poles": 4,
+      "ratingA": 0,
+      "modules": 4
+     },
+     "children": []
+    },
+    {
+     "id": "n_mwn6z1ym535ykf",
+     "kind": "device",
+     "device": {
+      "catalogId": "Hager|CDA/CEA/CFA|4P|40A|30mA|A",
+      "type": "rcd",
+      "poles": 4,
+      "ratingA": 40,
+      "rcdmA": 30,
+      "rcdType": "A",
+      "modules": 4
+     },
+     "children": [
+      {
+       "id": "n_mwn6z1ym4nqx8z",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|B10",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 10,
+        "curve": "B",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym4llxv4",
+         "kind": "circuit",
+         "circuit": {
+          "label": "תאורה",
+          "loadType": "lighting",
+          "powerW": 600,
+          "cable": {
+           "mm2": 1.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1ym4mpa2j"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1ym4q8ve6",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym4o6yxz",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – סלון",
+          "loadType": "sockets",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L2",
+          "id": "cir_mwn6z1ym4pbrco"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1ym4ttv0o",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym4ro33c",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – מטבח",
+          "loadType": "sockets",
+          "powerW": 2000,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L3",
+          "id": "cir_mwn6z1ym4so0pi"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1ym4wcfly",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym4umz42",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – חדרים",
+          "loadType": "sockets",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1ym4vzjoy"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1ym4zhrfp",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym4xi9xs",
+         "kind": "circuit",
+         "circuit": {
+          "label": "מזגן",
+          "loadType": "ac",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L2",
+          "id": "cir_mwn6z1ym4ynqd6"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1ym523umo",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym50o6sl",
+         "kind": "circuit",
+         "circuit": {
+          "label": "דוד מים",
+          "loadType": "water-heater",
+          "powerW": 2500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L3",
+          "id": "cir_mwn6z1ym511xyp"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n_mwn6z1ym57wa5r",
+     "kind": "device",
+     "device": {
+      "catalogId": "Hager|CDA/CEA/CFA|4P|40A|30mA|A",
+      "type": "rcd",
+      "poles": 4,
+      "ratingA": 40,
+      "rcdmA": 30,
+      "rcdType": "A",
+      "modules": 4
+     },
+     "children": [
+      {
+       "id": "n_mwn6z1ym567wnb",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|3P|C20",
+        "type": "mcb",
+        "poles": 3,
+        "ratingA": 20,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 3
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1ym54wmjk",
+         "kind": "circuit",
+         "circuit": {
+          "label": "עמדת טעינה 11kW",
+          "loadType": "ev-charger",
+          "powerW": 11000,
+          "cable": {
+           "mm2": 4,
+           "cores": 5,
+           "lengthM": 25
+          },
+          "phase": "L123",
+          "id": "cir_mwn6z1ym55s3nx"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

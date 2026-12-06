@@ -1,0 +1,411 @@
+[
+ {
+  "brand": "ABB",
+  "series": "SH200",
+  "poles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "curves": [
+   "B",
+   "C"
+  ],
+  "ratings": [
+   6,
+   10,
+   13,
+   16,
+   20,
+   25,
+   32,
+   40,
+   50,
+   63
+  ],
+  "icn_ka": 6,
+  "icu_ka": null,
+  "verified": true,
+  "source": "https://www.vertiv.com/4a0ec9/globalassets/documents/documentos_bzab34815_029ri-ns732lbr/1301-nfsb-abb-6-63a-reva_275135_0.pdf",
+  "note": "קוד דגם: SH20{p}-{curve}{A}. רשימת עקומות וזרמים מלאה לאמת מול הקטלוג.",
+  "sku_pattern": "SH20{p}-{curve}{a}",
+  "sku_verified": true
+ },
+ {
+  "brand": "ABB",
+  "series": "S200",
+  "poles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "curves": [
+   "B",
+   "C",
+   "D",
+   "K",
+   "Z"
+  ],
+  "ratings": [
+   6,
+   10,
+   13,
+   16,
+   20,
+   25,
+   32,
+   40,
+   50,
+   63
+  ],
+  "icn_ka": 6,
+  "icu_ka": null,
+  "verified": false,
+  "source": "https://www.scribd.com/document/94547154/ABB-S200-Miniature-Circuit-Breakers",
+  "note": "טווח 0.5–63A ועקומות B/C/D/K/Z מאומתים; כושר ניתוק 6kA לפי מוסכמת השם (ללא סיומת) — לאמת.",
+  "sku_pattern": "S20{p}-{curve}{a}",
+  "sku_verified": false
+ },
+ {
+  "brand": "ABB",
+  "series": "S200M",
+  "poles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "curves": [
+   "B",
+   "C",
+   "D",
+   "K",
+   "Z"
+  ],
+  "ratings": [
+   6,
+   10,
+   13,
+   16,
+   20,
+   25,
+   32,
+   40,
+   50,
+   63
+  ],
+  "icn_ka": 10,
+  "icu_ka": null,
+  "verified": true,
+  "source": "https://docs.rs-online.com/0b0c/A700000015169820.pdf",
+  "note": "עד 10kA ב-230/400V ועד 63A לפי דף נתונים. עקומות K/Z לאמת.",
+  "sku_pattern": "S20{p}M-{curve}{a}",
+  "sku_verified": true
+ },
+ {
+  "brand": "ABB",
+  "series": "S200P",
+  "poles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "curves": [
+   "B",
+   "C",
+   "D",
+   "K",
+   "Z"
+  ],
+  "ratings": [
+   6,
+   10,
+   13,
+   16,
+   20,
+   25,
+   32,
+   40,
+   50,
+   63
+  ],
+  "icn_ka": null,
+  "icu_ka": null,
+  "verified": false,
+  "source": "https://www.scribd.com/document/94547154/ABB-S200-Miniature-Circuit-Breakers",
+  "note": "סדרת כושר ניתוק גבוה. ערכי kA משתנים לפי זרם — לא אומתו, למלא מהקטלוג.",
+  "sku_pattern": "S20{p}P-{curve}{a}",
+  "sku_verified": false
+ },
+ {
+  "brand": "Schneider",
+  "series": "Acti9 iC60N",
+  "poles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "curves": [
+   "B",
+   "C",
+   "D"
+  ],
+  "ratings": [
+   6,
+   10,
+   13,
+   16,
+   20,
+   25,
+   32,
+   40,
+   50,
+   63
+  ],
+  "icn_ka": 6,
+  "icu_ka": 10,
+  "verified": true,
+  "source": "https://datasheets.ibselectronics.com/A9F04206-Schneider-Electric-datasheet-177531495.pdf",
+  "note": "Icn 6kA (60898-1), Icu 10kA (60947-2). מק\"טים A9F… — אין תבנית פשוטה, להזין מהמחירון.",
+  "sku_pattern": null,
+  "sku_verified": false
+ },
+ {
+  "brand": "Schneider",
+  "series": "Acti9 iC60H",
+  "poles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "curves": [
+   "B",
+   "C",
+   "D"
+  ],
+  "ratings": [
+   6,
+   10,
+   13,
+   16,
+   20,
+   25,
+   32,
+   40,
+   50,
+   63
+  ],
+  "icn_ka": 10,
+  "icu_ka": 15,
+  "verified": true,
+  "source": "https://cdn.yesss.co.uk/documents/927387_03_A9F55363_Datasheet_ce1f712c55dd4c548cea4d23f8b0ae91.pdf",
+  "note": "Icn 10kA ב-415V, Icu 15kA. סף מגנטי: B=4In, C=8In, D=12In (±20%).",
+  "sku_pattern": null,
+  "sku_verified": false
+ },
+ {
+  "brand": "Chint",
+  "series": "NXB-63",
+  "poles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "curves": [
+   "B",
+   "C",
+   "D"
+  ],
+  "ratings": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   10,
+   16,
+   20,
+   25,
+   32,
+   40,
+   50,
+   63
+  ],
+  "icn_ka": 6,
+  "icu_ka": null,
+  "verified": true,
+  "source": "https://www.sntelec.com/?p=10743",
+  "note": "זרמים 1–63A, 1P–4P, עקומות B/C/D, 6kA. מקור: מפיץ — לאמת מול קטלוג Chint.",
+  "sku_pattern": null,
+  "sku_verified": false
+ },
+ {
+  "brand": "Chint",
+  "series": "NXB-63H",
+  "poles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "curves": [
+   "B",
+   "C",
+   "D"
+  ],
+  "ratings": [
+   6,
+   10,
+   13,
+   16,
+   20,
+   25,
+   32,
+   40,
+   50,
+   63
+  ],
+  "icn_ka": 10,
+  "icu_ka": null,
+  "verified": true,
+  "source": "https://www.chintglobal.com/global/en/products/low-voltage/iec/final-power-distribution/nxb-63h.html",
+  "note": "10kA לפי IEC/EN 60898-1 (אתר Chint). זרמים ועקומות לאמת.",
+  "sku_pattern": null,
+  "sku_verified": false
+ },
+ {
+  "brand": "Chint",
+  "series": "NB1-63 / NB1-63H",
+  "poles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "curves": [
+   "B",
+   "C",
+   "D"
+  ],
+  "ratings": [
+   6,
+   10,
+   13,
+   16,
+   20,
+   25,
+   32,
+   40,
+   50,
+   63
+  ],
+  "icn_ka": 6,
+  "icu_ka": null,
+  "verified": false,
+  "source": "https://sntelec.com/product/chint-nxb-63-mcb/?lang=zh-CN",
+  "note": "NB1-63 6kA, NB1-63H 10kA לפי מפיץ. לפצל לשתי סדרות אחרי אימות.",
+  "sku_pattern": null,
+  "sku_verified": false
+ },
+ {
+  "brand": "Hager",
+  "series": "MCN (C) / MBN (B)",
+  "poles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "curves": [
+   "B",
+   "C"
+  ],
+  "ratings": [
+   6,
+   10,
+   13,
+   16,
+   20,
+   25,
+   32,
+   40,
+   50,
+   63
+  ],
+  "icn_ka": 6,
+  "icu_ka": null,
+  "verified": false,
+  "source": "https://hager.com/intl-en/catalogue/information/ndn110a-mcb-1p-10ka-15ka-d-10a-1m",
+  "note": "MCN120A = 1P 6kA C-20A מאומת. שם MBN לעקומה B ושאר הטווח — לאמת.",
+  "sku_pattern": "M{curve}N{p}{a2}A",
+  "sku_verified": false
+ },
+ {
+  "brand": "Hager",
+  "series": "NBN / NCN / NDN",
+  "poles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "curves": [
+   "B",
+   "C",
+   "D"
+  ],
+  "ratings": [
+   6,
+   10,
+   13,
+   16,
+   20,
+   25,
+   32,
+   40,
+   50,
+   63
+  ],
+  "icn_ka": 10,
+  "icu_ka": 15,
+  "verified": true,
+  "source": "https://hager.com/intl-en/catalogue/information/ncn106a-mcb-1p-10ka-15ka-c-6a-1m",
+  "note": "Icn 10kA, Icu 15kA. טווח 0.5–63A. מידות קוטב: 83×17.5×70 מ\"מ. תבנית מק\"ט מאומתת מדוגמאות (NCN106A, NCN363A, NBN440A, NDN225A).",
+  "sku_pattern": "N{curve}N{p}{a2}A",
+  "sku_verified": true
+ },
+ {
+  "brand": "Hager",
+  "series": "HMB / HMC / HMD (80–125A)",
+  "poles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "curves": [
+   "B",
+   "C",
+   "D"
+  ],
+  "ratings": [
+   80,
+   100,
+   125
+  ],
+  "icn_ka": 15,
+  "icu_ka": null,
+  "verified": true,
+  "source": "https://storage.electrika.com/flips/0330-hager2016-16/files/assets/basic-html/page-160.html",
+  "note": "80–125A, 15kA. 1.5 מודול לקוטב (HMD180T). שמות HMB/HMF לאמת.",
+  "sku_pattern": null,
+  "sku_verified": false,
+  "modules_per_pole": 1.5
+ }
+]

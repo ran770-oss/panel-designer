@@ -1,0 +1,327 @@
+{
+ "id": "commercial-small",
+ "title": "לוח מסחרי קטן",
+ "description": "3×63A, מיזוג מרכזי",
+ "panel": {
+  "id": "commercial-small",
+  "name": "לוח עסק קטן",
+  "location": "חדר חשמל",
+  "supply": {
+   "type": "grid",
+   "phases": 3,
+   "connectionSizeA": 63,
+   "voltage": 400
+  },
+  "earthing": "TN-C-S",
+  "dwelling": false,
+  "enclosure": {
+   "rows": 3,
+   "modulesPerRow": 18
+  },
+  "root": {
+   "id": "n_mwn6z1yk2xybqh",
+   "kind": "device",
+   "device": {
+    "catalogId": "Hager|NBN_/_NCN_/_NDN|3P|C63",
+    "type": "mcb",
+    "poles": 3,
+    "ratingA": 63,
+    "curve": "C",
+    "breakingKA": 10,
+    "modules": 3
+   },
+   "children": [
+    {
+     "id": "n_mwn6z1yk26rwj9",
+     "kind": "device",
+     "device": {
+      "catalogId": "hager-spd-4p",
+      "type": "spd",
+      "poles": 4,
+      "ratingA": 0,
+      "modules": 4
+     },
+     "children": []
+    },
+    {
+     "id": "n_mwn6z1yk2sejop",
+     "kind": "device",
+     "device": {
+      "catalogId": "Hager|CDA/CEA/CFA|4P|40A|30mA|A",
+      "type": "rcd",
+      "poles": 4,
+      "ratingA": 40,
+      "rcdmA": 30,
+      "rcdType": "A",
+      "modules": 4
+     },
+     "children": [
+      {
+       "id": "n_mwn6z1yk29pjgg",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|B10",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 10,
+        "curve": "B",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk27uf5w",
+         "kind": "circuit",
+         "circuit": {
+          "label": "תאורה – אולם",
+          "loadType": "lighting",
+          "powerW": 800,
+          "cable": {
+           "mm2": 1.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yk28vm8f"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk2cg8z8",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|B10",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 10,
+        "curve": "B",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk2apm9g",
+         "kind": "circuit",
+         "circuit": {
+          "label": "תאורה – מחסן ושירותים",
+          "loadType": "lighting",
+          "powerW": 500,
+          "cable": {
+           "mm2": 1.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L2",
+          "id": "cir_mwn6z1yk2bswrj"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk2fpbi4",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|B10",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 10,
+        "curve": "B",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk2d9eyu",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שלט ותאורת חוץ",
+          "loadType": "lighting",
+          "powerW": 400,
+          "cable": {
+           "mm2": 1.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L3",
+          "id": "cir_mwn6z1yk2e6ve1"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk2i0rws",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk2g8fcb",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – קופה ומחשבים",
+          "loadType": "sockets",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yk2hyq80"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk2l52ft",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk2jih9z",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – אולם",
+          "loadType": "sockets",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L2",
+          "id": "cir_mwn6z1yk2k9iq2"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk2o4a8f",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk2mm3lc",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – מטבחון",
+          "loadType": "sockets",
+          "powerW": 2000,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L3",
+          "id": "cir_mwn6z1yk2nk7vv"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yk2rjg76",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|1P|C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk2pcntk",
+         "kind": "circuit",
+         "circuit": {
+          "label": "מקרר תצוגה",
+          "loadType": "other",
+          "powerW": 1200,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yk2qaffc"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n_mwn6z1yk2w6phe",
+     "kind": "device",
+     "device": {
+      "catalogId": "Hager|CDA/CEA/CFA|4P|40A|30mA|A",
+      "type": "rcd",
+      "poles": 4,
+      "ratingA": 40,
+      "rcdmA": 30,
+      "rcdType": "A",
+      "modules": 4
+     },
+     "children": [
+      {
+       "id": "n_mwn6z1yk2vyjgz",
+       "kind": "device",
+       "device": {
+        "catalogId": "Hager|NBN_/_NCN_/_NDN|3P|C25",
+        "type": "mcb",
+        "poles": 3,
+        "ratingA": 25,
+        "curve": "C",
+        "breakingKA": 10,
+        "modules": 3
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yk2trb77",
+         "kind": "circuit",
+         "circuit": {
+          "label": "מיזוג מרכזי",
+          "loadType": "ac",
+          "powerW": 9000,
+          "cable": {
+           "mm2": 6,
+           "cores": 5,
+           "lengthM": 25
+          },
+          "phase": "L123",
+          "id": "cir_mwn6z1yk2u9psx"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

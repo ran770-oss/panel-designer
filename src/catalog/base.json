@@ -1,0 +1,4431 @@
+[
+ {
+  "id": "generic-mcb-1p-B6",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-B6",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 6,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-B10",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-B10",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 10,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-B16",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-B16",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 16,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-B20",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-B20",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 20,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-B25",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-B25",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 25,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-B32",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-B32",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 32,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-B40",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-B40",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 40,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-B50",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-B50",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 50,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-B63",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-B63",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 63,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-C6",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-C6",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 6,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-C10",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-C10",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 10,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-C16",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-C16",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 16,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-C20",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-C20",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 20,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-C25",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-C25",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 25,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-C32",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-C32",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 32,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-C40",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-C40",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 40,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-C50",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-C50",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 50,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-1p-C63",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-1P-C63",
+  "type": "mcb",
+  "specs": {
+   "poles": 1,
+   "ratingA": 63,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-B6",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-B6",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 6,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-B10",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-B10",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 10,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-B16",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-B16",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 16,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-B20",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-B20",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 20,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-B25",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-B25",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 25,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-B32",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-B32",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 32,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-B40",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-B40",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 40,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-B50",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-B50",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 50,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-B63",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-B63",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 63,
+   "curve": "B",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-C6",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-C6",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 6,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-C10",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-C10",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 10,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-C16",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-C16",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 16,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-C20",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-C20",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 20,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-C25",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-C25",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 25,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-C32",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-C32",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 32,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-C40",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-C40",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 40,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-C50",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-C50",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 50,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mcb-3p-C63",
+  "brand": "גנרי",
+  "sku": "GEN-MCB-3P-C63",
+  "type": "mcb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 63,
+   "curve": "C",
+   "breakingKA": 6
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mccb-3p-100",
+  "brand": "גנרי",
+  "sku": "GEN-MCCB-3P-100",
+  "type": "mccb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 100,
+   "breakingKA": 25
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mccb-3p-160",
+  "brand": "גנרי",
+  "sku": "GEN-MCCB-3P-160",
+  "type": "mccb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 160,
+   "breakingKA": 25
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mccb-3p-250",
+  "brand": "גנרי",
+  "sku": "GEN-MCCB-3P-250",
+  "type": "mccb",
+  "specs": {
+   "poles": 3,
+   "ratingA": 250,
+   "breakingKA": 25
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-2p-25-30A",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-2P-25-30A",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25,
+   "rcdmA": 30,
+   "rcdType": "A"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-2p-25-30AC",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-2P-25-30AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25,
+   "rcdmA": 30,
+   "rcdType": "AC"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-2p-25-300A",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-2P-25-300A",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25,
+   "rcdmA": 300,
+   "rcdType": "A"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-2p-25-300AC",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-2P-25-300AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25,
+   "rcdmA": 300,
+   "rcdType": "AC"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-2p-40-30A",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-2P-40-30A",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "rcdmA": 30,
+   "rcdType": "A"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-2p-40-30AC",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-2P-40-30AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "rcdmA": 30,
+   "rcdType": "AC"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-2p-40-300A",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-2P-40-300A",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "rcdmA": 300,
+   "rcdType": "A"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-2p-40-300AC",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-2P-40-300AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "rcdmA": 300,
+   "rcdType": "AC"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-2p-63-30A",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-2P-63-30A",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "rcdmA": 30,
+   "rcdType": "A"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-2p-63-30AC",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-2P-63-30AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "rcdmA": 30,
+   "rcdType": "AC"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-2p-63-300A",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-2P-63-300A",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "rcdmA": 300,
+   "rcdType": "A"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-2p-63-300AC",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-2P-63-300AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "rcdmA": 300,
+   "rcdType": "AC"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-4p-25-30A",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-4P-25-30A",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 25,
+   "rcdmA": 30,
+   "rcdType": "A"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-4p-25-30AC",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-4P-25-30AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 25,
+   "rcdmA": 30,
+   "rcdType": "AC"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-4p-25-300A",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-4P-25-300A",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 25,
+   "rcdmA": 300,
+   "rcdType": "A"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-4p-25-300AC",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-4P-25-300AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 25,
+   "rcdmA": 300,
+   "rcdType": "AC"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-4p-40-30A",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-4P-40-30A",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "rcdmA": 30,
+   "rcdType": "A"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-4p-40-30AC",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-4P-40-30AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "rcdmA": 30,
+   "rcdType": "AC"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-4p-40-300A",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-4P-40-300A",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "rcdmA": 300,
+   "rcdType": "A"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-4p-40-300AC",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-4P-40-300AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "rcdmA": 300,
+   "rcdType": "AC"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-4p-63-30A",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-4P-63-30A",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "rcdmA": 30,
+   "rcdType": "A"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-4p-63-30AC",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-4P-63-30AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "rcdmA": 30,
+   "rcdType": "AC"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-4p-63-300A",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-4P-63-300A",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "rcdmA": 300,
+   "rcdType": "A"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcd-4p-63-300AC",
+  "brand": "גנרי",
+  "sku": "GEN-RCD-4P-63-300AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "rcdmA": 300,
+   "rcdType": "AC"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcbo-1pn-C10-30A",
+  "brand": "גנרי",
+  "sku": "GEN-RCBO-1PN-C10-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 10,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcbo-1pn-C16-30A",
+  "brand": "גנרי",
+  "sku": "GEN-RCBO-1PN-C16-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 16,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcbo-1pn-C20-30A",
+  "brand": "גנרי",
+  "sku": "GEN-RCBO-1PN-C20-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 20,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-rcbo-1pn-C32-30A",
+  "brand": "גנרי",
+  "sku": "GEN-RCBO-1PN-C32-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 32,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ms-1p-25",
+  "brand": "גנרי",
+  "sku": "GEN-MS-1P-25",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 25
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ms-1p-40",
+  "brand": "גנרי",
+  "sku": "GEN-MS-1P-40",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 40
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ms-1p-63",
+  "brand": "גנרי",
+  "sku": "GEN-MS-1P-63",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 63
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ms-1p-80",
+  "brand": "גנרי",
+  "sku": "GEN-MS-1P-80",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 80
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ms-1p-100",
+  "brand": "גנרי",
+  "sku": "GEN-MS-1P-100",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 100
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ms-1p-125",
+  "brand": "גנרי",
+  "sku": "GEN-MS-1P-125",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 125
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ms-3p-25",
+  "brand": "גנרי",
+  "sku": "GEN-MS-3P-25",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 25
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ms-3p-40",
+  "brand": "גנרי",
+  "sku": "GEN-MS-3P-40",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 40
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ms-3p-63",
+  "brand": "גנרי",
+  "sku": "GEN-MS-3P-63",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 63
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ms-3p-80",
+  "brand": "גנרי",
+  "sku": "GEN-MS-3P-80",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 80
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ms-3p-100",
+  "brand": "גנרי",
+  "sku": "GEN-MS-3P-100",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 100
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ms-3p-125",
+  "brand": "גנרי",
+  "sku": "GEN-MS-3P-125",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 125
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mts-2p-40",
+  "brand": "גנרי",
+  "sku": "GEN-MTS-2P-40",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mts-2p-63",
+  "brand": "גנרי",
+  "sku": "GEN-MTS-2P-63",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mts-2p-100",
+  "brand": "גנרי",
+  "sku": "GEN-MTS-2P-100",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mts-4p-40",
+  "brand": "גנרי",
+  "sku": "GEN-MTS-4P-40",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mts-4p-63",
+  "brand": "גנרי",
+  "sku": "GEN-MTS-4P-63",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-mts-4p-100",
+  "brand": "גנרי",
+  "sku": "GEN-MTS-4P-100",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ats-2p-40",
+  "brand": "גנרי",
+  "sku": "GEN-ATS-2P-40",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ats-2p-63",
+  "brand": "גנרי",
+  "sku": "GEN-ATS-2P-63",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ats-2p-100",
+  "brand": "גנרי",
+  "sku": "GEN-ATS-2P-100",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ats-4p-40",
+  "brand": "גנרי",
+  "sku": "GEN-ATS-4P-40",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ats-4p-63",
+  "brand": "גנרי",
+  "sku": "GEN-ATS-4P-63",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ats-4p-100",
+  "brand": "גנרי",
+  "sku": "GEN-ATS-4P-100",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-spd-2p",
+  "brand": "גנרי",
+  "sku": "GEN-SPD-2P",
+  "type": "spd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 0
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-spd-4p",
+  "brand": "גנרי",
+  "sku": "GEN-SPD-4P",
+  "type": "spd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 0
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ct-2p-25",
+  "brand": "גנרי",
+  "sku": "GEN-CT-2P-25",
+  "type": "contactor",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "generic-ct-4p-40",
+  "brand": "גנרי",
+  "sku": "GEN-CT-4P-40",
+  "type": "contactor",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-rcbo-1pn-C10-30A",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-RCBO-1PN-C10-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 10,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-rcbo-1pn-C16-30A",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-RCBO-1PN-C16-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 16,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-rcbo-1pn-C20-30A",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-RCBO-1PN-C20-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 20,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-rcbo-1pn-C32-30A",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-RCBO-1PN-C32-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 32,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ms-1p-25",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MS-1P-25",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 25
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ms-1p-40",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MS-1P-40",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 40
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ms-1p-63",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MS-1P-63",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 63
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ms-1p-80",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MS-1P-80",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 80
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ms-1p-100",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MS-1P-100",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 100
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ms-1p-125",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MS-1P-125",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 125
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ms-3p-25",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MS-3P-25",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 25
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ms-3p-40",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MS-3P-40",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 40
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ms-3p-63",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MS-3P-63",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 63
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ms-3p-80",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MS-3P-80",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 80
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ms-3p-100",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MS-3P-100",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 100
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ms-3p-125",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MS-3P-125",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 125
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-mts-2p-40",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MTS-2P-40",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-mts-2p-63",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MTS-2P-63",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-mts-2p-100",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MTS-2P-100",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-mts-4p-40",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MTS-4P-40",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-mts-4p-63",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MTS-4P-63",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-mts-4p-100",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-MTS-4P-100",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ats-2p-40",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-ATS-2P-40",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ats-2p-63",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-ATS-2P-63",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ats-2p-100",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-ATS-2P-100",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ats-4p-40",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-ATS-4P-40",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ats-4p-63",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-ATS-4P-63",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ats-4p-100",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-ATS-4P-100",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-spd-2p",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-SPD-2P",
+  "type": "spd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 0
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-spd-4p",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-SPD-4P",
+  "type": "spd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 0
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ct-2p-25",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-CT-2P-25",
+  "type": "contactor",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "schneider-ct-4p-40",
+  "brand": "Schneider",
+  "series": "פריט זמני",
+  "sku": "SCH-CT-4P-40",
+  "type": "contactor",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-rcbo-1pn-C10-30A",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-RCBO-1PN-C10-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 10,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-rcbo-1pn-C16-30A",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-RCBO-1PN-C16-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 16,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-rcbo-1pn-C20-30A",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-RCBO-1PN-C20-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 20,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-rcbo-1pn-C32-30A",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-RCBO-1PN-C32-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 32,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ms-1p-25",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MS-1P-25",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 25
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ms-1p-40",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MS-1P-40",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 40
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ms-1p-63",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MS-1P-63",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 63
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ms-1p-80",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MS-1P-80",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 80
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ms-1p-100",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MS-1P-100",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 100
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ms-1p-125",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MS-1P-125",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 125
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ms-3p-25",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MS-3P-25",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 25
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ms-3p-40",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MS-3P-40",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 40
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ms-3p-63",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MS-3P-63",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 63
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ms-3p-80",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MS-3P-80",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 80
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ms-3p-100",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MS-3P-100",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 100
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ms-3p-125",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MS-3P-125",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 125
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-mts-2p-40",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MTS-2P-40",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-mts-2p-63",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MTS-2P-63",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-mts-2p-100",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MTS-2P-100",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-mts-4p-40",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MTS-4P-40",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-mts-4p-63",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MTS-4P-63",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-mts-4p-100",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-MTS-4P-100",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ats-2p-40",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-ATS-2P-40",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ats-2p-63",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-ATS-2P-63",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ats-2p-100",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-ATS-2P-100",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ats-4p-40",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-ATS-4P-40",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ats-4p-63",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-ATS-4P-63",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ats-4p-100",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-ATS-4P-100",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-spd-2p",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-SPD-2P",
+  "type": "spd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 0
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-spd-4p",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-SPD-4P",
+  "type": "spd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 0
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ct-2p-25",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-CT-2P-25",
+  "type": "contactor",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "abb-ct-4p-40",
+  "brand": "ABB",
+  "series": "פריט זמני",
+  "sku": "ABB-CT-4P-40",
+  "type": "contactor",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-rcbo-1pn-C10-30A",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-RCBO-1PN-C10-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 10,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-rcbo-1pn-C16-30A",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-RCBO-1PN-C16-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 16,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-rcbo-1pn-C20-30A",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-RCBO-1PN-C20-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 20,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-rcbo-1pn-C32-30A",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-RCBO-1PN-C32-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 32,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ms-1p-25",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MS-1P-25",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 25
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ms-1p-40",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MS-1P-40",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 40
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ms-1p-63",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MS-1P-63",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 63
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ms-1p-80",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MS-1P-80",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 80
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ms-1p-100",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MS-1P-100",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 100
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ms-1p-125",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MS-1P-125",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 125
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ms-3p-25",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MS-3P-25",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 25
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ms-3p-40",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MS-3P-40",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 40
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ms-3p-63",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MS-3P-63",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 63
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ms-3p-80",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MS-3P-80",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 80
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ms-3p-100",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MS-3P-100",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 100
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ms-3p-125",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MS-3P-125",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 125
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-mts-2p-40",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MTS-2P-40",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-mts-2p-63",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MTS-2P-63",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-mts-2p-100",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MTS-2P-100",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-mts-4p-40",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MTS-4P-40",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-mts-4p-63",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MTS-4P-63",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-mts-4p-100",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-MTS-4P-100",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ats-2p-40",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-ATS-2P-40",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ats-2p-63",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-ATS-2P-63",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ats-2p-100",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-ATS-2P-100",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ats-4p-40",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-ATS-4P-40",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ats-4p-63",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-ATS-4P-63",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ats-4p-100",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-ATS-4P-100",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-spd-2p",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-SPD-2P",
+  "type": "spd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 0
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-spd-4p",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-SPD-4P",
+  "type": "spd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 0
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ct-2p-25",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-CT-2P-25",
+  "type": "contactor",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "hager-ct-4p-40",
+  "brand": "Hager",
+  "series": "פריט זמני",
+  "sku": "HAG-CT-4P-40",
+  "type": "contactor",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-2p-25-30A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-2P-25-30A",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25,
+   "rcdmA": 30,
+   "rcdType": "A"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-2p-25-30AC",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-2P-25-30AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25,
+   "rcdmA": 30,
+   "rcdType": "AC"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-2p-25-300A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-2P-25-300A",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25,
+   "rcdmA": 300,
+   "rcdType": "A"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-2p-25-300AC",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-2P-25-300AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25,
+   "rcdmA": 300,
+   "rcdType": "AC"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-2p-40-30A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-2P-40-30A",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "rcdmA": 30,
+   "rcdType": "A"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-2p-40-30AC",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-2P-40-30AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "rcdmA": 30,
+   "rcdType": "AC"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-2p-40-300A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-2P-40-300A",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "rcdmA": 300,
+   "rcdType": "A"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-2p-40-300AC",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-2P-40-300AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "rcdmA": 300,
+   "rcdType": "AC"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-2p-63-30A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-2P-63-30A",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "rcdmA": 30,
+   "rcdType": "A"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-2p-63-30AC",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-2P-63-30AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "rcdmA": 30,
+   "rcdType": "AC"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-2p-63-300A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-2P-63-300A",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "rcdmA": 300,
+   "rcdType": "A"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-2p-63-300AC",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-2P-63-300AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "rcdmA": 300,
+   "rcdType": "AC"
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-4p-25-30A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-4P-25-30A",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 25,
+   "rcdmA": 30,
+   "rcdType": "A"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-4p-25-30AC",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-4P-25-30AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 25,
+   "rcdmA": 30,
+   "rcdType": "AC"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-4p-25-300A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-4P-25-300A",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 25,
+   "rcdmA": 300,
+   "rcdType": "A"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-4p-25-300AC",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-4P-25-300AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 25,
+   "rcdmA": 300,
+   "rcdType": "AC"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-4p-40-30A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-4P-40-30A",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "rcdmA": 30,
+   "rcdType": "A"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-4p-40-30AC",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-4P-40-30AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "rcdmA": 30,
+   "rcdType": "AC"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-4p-40-300A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-4P-40-300A",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "rcdmA": 300,
+   "rcdType": "A"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-4p-40-300AC",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-4P-40-300AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "rcdmA": 300,
+   "rcdType": "AC"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-4p-63-30A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-4P-63-30A",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "rcdmA": 30,
+   "rcdType": "A"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-4p-63-30AC",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-4P-63-30AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "rcdmA": 30,
+   "rcdType": "AC"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-4p-63-300A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-4P-63-300A",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "rcdmA": 300,
+   "rcdType": "A"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcd-4p-63-300AC",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCD-4P-63-300AC",
+  "type": "rcd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "rcdmA": 300,
+   "rcdType": "AC"
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcbo-1pn-C10-30A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCBO-1PN-C10-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 10,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcbo-1pn-C16-30A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCBO-1PN-C16-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 16,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcbo-1pn-C20-30A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCBO-1PN-C20-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 20,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-rcbo-1pn-C32-30A",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-RCBO-1PN-C32-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 32,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ms-1p-25",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MS-1P-25",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 25
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ms-1p-40",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MS-1P-40",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 40
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ms-1p-63",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MS-1P-63",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 63
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ms-1p-80",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MS-1P-80",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 80
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ms-1p-100",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MS-1P-100",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 100
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ms-1p-125",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MS-1P-125",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 125
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ms-3p-25",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MS-3P-25",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 25
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ms-3p-40",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MS-3P-40",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 40
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ms-3p-63",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MS-3P-63",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 63
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ms-3p-80",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MS-3P-80",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 80
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ms-3p-100",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MS-3P-100",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 100
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ms-3p-125",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MS-3P-125",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 125
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-mts-2p-40",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MTS-2P-40",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-mts-2p-63",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MTS-2P-63",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-mts-2p-100",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MTS-2P-100",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-mts-4p-40",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MTS-4P-40",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-mts-4p-63",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MTS-4P-63",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-mts-4p-100",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-MTS-4P-100",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ats-2p-40",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-ATS-2P-40",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ats-2p-63",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-ATS-2P-63",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ats-2p-100",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-ATS-2P-100",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ats-4p-40",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-ATS-4P-40",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ats-4p-63",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-ATS-4P-63",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ats-4p-100",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-ATS-4P-100",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-spd-2p",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-SPD-2P",
+  "type": "spd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 0
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-spd-4p",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-SPD-4P",
+  "type": "spd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 0
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ct-2p-25",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-CT-2P-25",
+  "type": "contactor",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "eaton-ct-4p-40",
+  "brand": "Eaton",
+  "series": "פריט זמני",
+  "sku": "EAT-CT-4P-40",
+  "type": "contactor",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-rcbo-1pn-C10-30A",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-RCBO-1PN-C10-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 10,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-rcbo-1pn-C16-30A",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-RCBO-1PN-C16-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 16,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-rcbo-1pn-C20-30A",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-RCBO-1PN-C20-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 20,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-rcbo-1pn-C32-30A",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-RCBO-1PN-C32-30A",
+  "type": "rcbo",
+  "specs": {
+   "poles": 2,
+   "ratingA": 32,
+   "curve": "C",
+   "rcdmA": 30,
+   "rcdType": "A",
+   "breakingKA": 6
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ms-1p-25",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MS-1P-25",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 25
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ms-1p-40",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MS-1P-40",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 40
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ms-1p-63",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MS-1P-63",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 63
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ms-1p-80",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MS-1P-80",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 80
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ms-1p-100",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MS-1P-100",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 100
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ms-1p-125",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MS-1P-125",
+  "type": "main-switch",
+  "specs": {
+   "poles": 1,
+   "ratingA": 125
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ms-3p-25",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MS-3P-25",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 25
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ms-3p-40",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MS-3P-40",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 40
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ms-3p-63",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MS-3P-63",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 63
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ms-3p-80",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MS-3P-80",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 80
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ms-3p-100",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MS-3P-100",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 100
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ms-3p-125",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MS-3P-125",
+  "type": "main-switch",
+  "specs": {
+   "poles": 3,
+   "ratingA": 125
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-mts-2p-40",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MTS-2P-40",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-mts-2p-63",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MTS-2P-63",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-mts-2p-100",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MTS-2P-100",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 2,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-mts-4p-40",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MTS-4P-40",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-mts-4p-63",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MTS-4P-63",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-mts-4p-100",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-MTS-4P-100",
+  "type": "manual-transfer",
+  "specs": {
+   "poles": 4,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ats-2p-40",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-ATS-2P-40",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ats-2p-63",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-ATS-2P-63",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ats-2p-100",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-ATS-2P-100",
+  "type": "ats",
+  "specs": {
+   "poles": 2,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 6,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ats-4p-40",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-ATS-4P-40",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ats-4p-63",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-ATS-4P-63",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 63,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ats-4p-100",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-ATS-4P-100",
+  "type": "ats",
+  "specs": {
+   "poles": 4,
+   "ratingA": 100,
+   "interlock": true
+  },
+  "modules": 8,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-spd-2p",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-SPD-2P",
+  "type": "spd",
+  "specs": {
+   "poles": 2,
+   "ratingA": 0
+  },
+  "modules": 2,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-spd-4p",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-SPD-4P",
+  "type": "spd",
+  "specs": {
+   "poles": 4,
+   "ratingA": 0
+  },
+  "modules": 4,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ct-2p-25",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-CT-2P-25",
+  "type": "contactor",
+  "specs": {
+   "poles": 2,
+   "ratingA": 25
+  },
+  "modules": 1,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ },
+ {
+  "id": "chint-ct-4p-40",
+  "brand": "Chint",
+  "series": "פריט זמני",
+  "sku": "CHI-CT-4P-40",
+  "type": "contactor",
+  "specs": {
+   "poles": 4,
+   "ratingA": 40
+  },
+  "modules": 3,
+  "verified": false,
+  "skuVerified": false,
+  "note": "פריט זמני — מק\"ט פנימי וערכים טיפוסיים. להחליף בפריט מקטלוג היצרן."
+ }
+]

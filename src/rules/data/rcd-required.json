@@ -1,0 +1,14 @@
+{
+  "description": "סוגי עומס שדורשים הגנת פחת, והרגישות המקסימלית. ערכים לא מאומתים.",
+  "values": [
+    { "loadType": "sockets", "maxmA": 30, "verified": false },
+    { "loadType": "washer", "maxmA": 30, "verified": false },
+    { "loadType": "water-heater", "maxmA": 30, "verified": false },
+    { "loadType": "ev-charger", "maxmA": 30, "minType": "A", "verified": false },
+    { "loadType": "lighting", "maxmA": 30, "verified": false },
+    { "loadType": "ac", "maxmA": 30, "verified": false },
+    { "loadType": "oven", "maxmA": 30, "verified": false },
+    { "loadType": "cooktop", "maxmA": 30, "verified": false },
+    { "loadType": "pump", "maxmA": 30, "verified": false }
+  ]
+}

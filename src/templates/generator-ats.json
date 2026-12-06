@@ -1,0 +1,370 @@
+{
+ "id": "generator-ats",
+ "title": "גנרטור ומערכת החלפה",
+ "description": "ATS בין חברת החשמל לגנרטור",
+ "panel": {
+  "id": "generator-ats",
+  "name": "לוח עם גנרטור ומערכת החלפה",
+  "location": "כניסה לדירה",
+  "supply": {
+   "type": "grid",
+   "phases": 3,
+   "connectionSizeA": 40,
+   "voltage": 400
+  },
+  "earthing": "TN-C-S",
+  "dwelling": true,
+  "enclosure": {
+   "rows": 3,
+   "modulesPerRow": 18
+  },
+  "root": {
+   "id": "tr",
+   "kind": "transfer",
+   "sources": [
+    {
+     "type": "grid",
+     "phases": 3,
+     "connectionSizeA": 40,
+     "voltage": 400
+    },
+    {
+     "type": "generator",
+     "phases": 3,
+     "connectionSizeA": 40,
+     "voltage": 400,
+     "label": "גנרטור 25kVA"
+    }
+   ],
+   "device": {
+    "catalogId": "abb-ats-4p-63",
+    "type": "ats",
+    "poles": 4,
+    "ratingA": 63,
+    "interlock": true,
+    "modules": 8
+   },
+   "child": {
+    "id": "n_mwn6z1yl3rh5v8",
+    "kind": "device",
+    "device": {
+     "catalogId": "ABB|S200M|3P|C40",
+     "type": "mcb",
+     "poles": 3,
+     "ratingA": 40,
+     "curve": "C",
+     "breakingKA": 10,
+     "modules": 3
+    },
+    "children": [
+     {
+      "id": "n_mwn6z1yl2yhu4w",
+      "kind": "device",
+      "device": {
+       "catalogId": "abb-spd-4p",
+       "type": "spd",
+       "poles": 4,
+       "ratingA": 0,
+       "modules": 4
+      },
+      "children": []
+     },
+     {
+      "id": "n_mwn6z1yl3qgjtu",
+      "kind": "device",
+      "device": {
+       "catalogId": "ABB|F200|4P|40A|30mA|A",
+       "type": "rcd",
+       "poles": 4,
+       "ratingA": 40,
+       "rcdmA": 30,
+       "rcdType": "A",
+       "modules": 4
+      },
+      "children": [
+       {
+        "id": "n_mwn6z1yl316r90",
+        "kind": "device",
+        "device": {
+         "catalogId": "ABB|S200M|1P|B10",
+         "type": "mcb",
+         "poles": 1,
+         "ratingA": 10,
+         "curve": "B",
+         "breakingKA": 10,
+         "modules": 1
+        },
+        "children": [
+         {
+          "id": "c_mwn6z1yl2zqatq",
+          "kind": "circuit",
+          "circuit": {
+           "label": "תאורה",
+           "loadType": "lighting",
+           "powerW": 600,
+           "cable": {
+            "mm2": 1.5,
+            "cores": 3,
+            "lengthM": 15
+           },
+           "phase": "L1",
+           "id": "cir_mwn6z1yl30z1d5"
+          }
+         }
+        ]
+       },
+       {
+        "id": "n_mwn6z1yl343x43",
+        "kind": "device",
+        "device": {
+         "catalogId": "ABB|S200M|1P|C16",
+         "type": "mcb",
+         "poles": 1,
+         "ratingA": 16,
+         "curve": "C",
+         "breakingKA": 10,
+         "modules": 1
+        },
+        "children": [
+         {
+          "id": "c_mwn6z1yl32305v",
+          "kind": "circuit",
+          "circuit": {
+           "label": "שקעים – סלון",
+           "loadType": "sockets",
+           "powerW": 1500,
+           "cable": {
+            "mm2": 2.5,
+            "cores": 3,
+            "lengthM": 15
+           },
+           "phase": "L2",
+           "id": "cir_mwn6z1yl33vckm"
+          }
+         }
+        ]
+       },
+       {
+        "id": "n_mwn6z1yl37ni8o",
+        "kind": "device",
+        "device": {
+         "catalogId": "ABB|S200M|1P|C16",
+         "type": "mcb",
+         "poles": 1,
+         "ratingA": 16,
+         "curve": "C",
+         "breakingKA": 10,
+         "modules": 1
+        },
+        "children": [
+         {
+          "id": "c_mwn6z1yl35badz",
+          "kind": "circuit",
+          "circuit": {
+           "label": "שקעים – מטבח",
+           "loadType": "sockets",
+           "powerW": 2000,
+           "cable": {
+            "mm2": 2.5,
+            "cores": 3,
+            "lengthM": 15
+           },
+           "phase": "L3",
+           "id": "cir_mwn6z1yl36yypg"
+          }
+         }
+        ]
+       },
+       {
+        "id": "n_mwn6z1yl3an6wi",
+        "kind": "device",
+        "device": {
+         "catalogId": "ABB|S200M|1P|C16",
+         "type": "mcb",
+         "poles": 1,
+         "ratingA": 16,
+         "curve": "C",
+         "breakingKA": 10,
+         "modules": 1
+        },
+        "children": [
+         {
+          "id": "c_mwn6z1yl38ooyw",
+          "kind": "circuit",
+          "circuit": {
+           "label": "מקרר ומקפיא",
+           "loadType": "sockets",
+           "powerW": 800,
+           "cable": {
+            "mm2": 2.5,
+            "cores": 3,
+            "lengthM": 15
+           },
+           "phase": "L1",
+           "id": "cir_mwn6z1yl392bfc"
+          }
+         }
+        ]
+       },
+       {
+        "id": "n_mwn6z1yl3dclcb",
+        "kind": "device",
+        "device": {
+         "catalogId": "ABB|S200M|1P|C16",
+         "type": "mcb",
+         "poles": 1,
+         "ratingA": 16,
+         "curve": "C",
+         "breakingKA": 10,
+         "modules": 1
+        },
+        "children": [
+         {
+          "id": "c_mwn6z1yl3bz7h4",
+          "kind": "circuit",
+          "circuit": {
+           "label": "משאבת מים",
+           "loadType": "pump",
+           "powerW": 1500,
+           "cable": {
+            "mm2": 2.5,
+            "cores": 3,
+            "lengthM": 15
+           },
+           "phase": "L2",
+           "id": "cir_mwn6z1yl3cjgid"
+          }
+         }
+        ]
+       },
+       {
+        "id": "n_mwn6z1yl3g4ww8",
+        "kind": "device",
+        "device": {
+         "catalogId": "ABB|S200M|1P|C16",
+         "type": "mcb",
+         "poles": 1,
+         "ratingA": 16,
+         "curve": "C",
+         "breakingKA": 10,
+         "modules": 1
+        },
+        "children": [
+         {
+          "id": "c_mwn6z1yl3eip7a",
+          "kind": "circuit",
+          "circuit": {
+           "label": "מזגן",
+           "loadType": "ac",
+           "powerW": 1500,
+           "cable": {
+            "mm2": 2.5,
+            "cores": 3,
+            "lengthM": 15
+           },
+           "phase": "L1",
+           "id": "cir_mwn6z1yl3frn5k"
+          }
+         }
+        ]
+       },
+       {
+        "id": "n_mwn6z1yl3jy7a5",
+        "kind": "device",
+        "device": {
+         "catalogId": "ABB|S200M|1P|C16",
+         "type": "mcb",
+         "poles": 1,
+         "ratingA": 16,
+         "curve": "C",
+         "breakingKA": 10,
+         "modules": 1
+        },
+        "children": [
+         {
+          "id": "c_mwn6z1yl3hctbs",
+          "kind": "circuit",
+          "circuit": {
+           "label": "שקעים – חדרים",
+           "loadType": "sockets",
+           "powerW": 1500,
+           "cable": {
+            "mm2": 2.5,
+            "cores": 3,
+            "lengthM": 15
+           },
+           "phase": "L1",
+           "id": "cir_mwn6z1yl3i4lno"
+          }
+         }
+        ]
+       },
+       {
+        "id": "n_mwn6z1yl3m1n0n",
+        "kind": "device",
+        "device": {
+         "catalogId": "ABB|S200M|1P|C16",
+         "type": "mcb",
+         "poles": 1,
+         "ratingA": 16,
+         "curve": "C",
+         "breakingKA": 10,
+         "modules": 1
+        },
+        "children": [
+         {
+          "id": "c_mwn6z1yl3kxeva",
+          "kind": "circuit",
+          "circuit": {
+           "label": "דוד מים",
+           "loadType": "water-heater",
+           "powerW": 2500,
+           "cable": {
+            "mm2": 2.5,
+            "cores": 3,
+            "lengthM": 15
+           },
+           "phase": "L2",
+           "id": "cir_mwn6z1yl3luuec"
+          }
+         }
+        ]
+       },
+       {
+        "id": "n_mwn6z1yl3p2qp9",
+        "kind": "device",
+        "device": {
+         "catalogId": "ABB|S200M|1P|C16",
+         "type": "mcb",
+         "poles": 1,
+         "ratingA": 16,
+         "curve": "C",
+         "breakingKA": 10,
+         "modules": 1
+        },
+        "children": [
+         {
+          "id": "c_mwn6z1yl3nj79b",
+          "kind": "circuit",
+          "circuit": {
+           "label": "תנור אפייה",
+           "loadType": "oven",
+           "powerW": 2000,
+           "cable": {
+            "mm2": 2.5,
+            "cores": 3,
+            "lengthM": 15
+           },
+           "phase": "L3",
+           "id": "cir_mwn6z1yl3ozt83"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

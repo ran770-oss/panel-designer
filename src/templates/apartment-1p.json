@@ -1,0 +1,389 @@
+{
+ "id": "apartment-1p",
+ "title": "דירה חד-פאזית",
+ "description": "1×40A, שני פחתים, 10 מעגלים",
+ "panel": {
+  "id": "apartment-1p",
+  "name": "לוח דירתי",
+  "location": "כניסה לדירה",
+  "supply": {
+   "type": "grid",
+   "phases": 1,
+   "connectionSizeA": 40,
+   "voltage": 230
+  },
+  "earthing": "TN-C-S",
+  "dwelling": true,
+  "enclosure": {
+   "rows": 2,
+   "modulesPerRow": 18
+  },
+  "root": {
+   "id": "n_mwn6z1yjyj69d",
+   "kind": "device",
+   "device": {
+    "catalogId": "generic-mcb-1p-C40",
+    "type": "mcb",
+    "poles": 1,
+    "ratingA": 40,
+    "curve": "C",
+    "breakingKA": 6,
+    "modules": 1
+   },
+   "children": [
+    {
+     "id": "n_mwn6z1yi11cdv",
+     "kind": "device",
+     "device": {
+      "catalogId": "generic-spd-2p",
+      "type": "spd",
+      "poles": 2,
+      "ratingA": 0,
+      "modules": 2
+     },
+     "children": []
+    },
+    {
+     "id": "n_mwn6z1yjkq1li",
+     "kind": "device",
+     "device": {
+      "catalogId": "generic-rcd-2p-40-30A",
+      "type": "rcd",
+      "poles": 2,
+      "ratingA": 40,
+      "rcdmA": 30,
+      "rcdType": "A",
+      "modules": 2
+     },
+     "children": [
+      {
+       "id": "n_mwn6z1yi4incv",
+       "kind": "device",
+       "device": {
+        "catalogId": "generic-mcb-1p-B10",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 10,
+        "curve": "B",
+        "breakingKA": 6,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yi2wwpv",
+         "kind": "circuit",
+         "circuit": {
+          "label": "תאורה – סלון ומטבח",
+          "loadType": "lighting",
+          "powerW": 400,
+          "cable": {
+           "mm2": 1.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yi36aq5"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yj72fog",
+       "kind": "device",
+       "device": {
+        "catalogId": "generic-mcb-1p-B10",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 10,
+        "curve": "B",
+        "breakingKA": 6,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yj5bggf",
+         "kind": "circuit",
+         "circuit": {
+          "label": "תאורה – חדרים",
+          "loadType": "lighting",
+          "powerW": 400,
+          "cable": {
+           "mm2": 1.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yj6n7x5"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yjakjtt",
+       "kind": "device",
+       "device": {
+        "catalogId": "generic-mcb-1p-C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 6,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yj8q0tj",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – סלון",
+          "loadType": "sockets",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yj9pc0w"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yjdb628",
+       "kind": "device",
+       "device": {
+        "catalogId": "generic-mcb-1p-C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 6,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yjb55sh",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – מטבח",
+          "loadType": "sockets",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yjc1sx6"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yjgqffd",
+       "kind": "device",
+       "device": {
+        "catalogId": "generic-mcb-1p-C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 6,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yje9weg",
+         "kind": "circuit",
+         "circuit": {
+          "label": "שקעים – חדרים",
+          "loadType": "sockets",
+          "powerW": 1500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yjfb2tr"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yjjk8lg",
+       "kind": "device",
+       "device": {
+        "catalogId": "generic-mcb-1p-C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 6,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yjhwxv9",
+         "kind": "circuit",
+         "circuit": {
+          "label": "מכונת כביסה",
+          "loadType": "washer",
+          "powerW": 2000,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yjimjd9"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n_mwn6z1yjxhck7",
+     "kind": "device",
+     "device": {
+      "catalogId": "generic-rcd-2p-40-30A",
+      "type": "rcd",
+      "poles": 2,
+      "ratingA": 40,
+      "rcdmA": 30,
+      "rcdType": "A",
+      "modules": 2
+     },
+     "children": [
+      {
+       "id": "n_mwn6z1yjnsiyc",
+       "kind": "device",
+       "device": {
+        "catalogId": "generic-mcb-1p-C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 6,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yjlgyq6",
+         "kind": "circuit",
+         "circuit": {
+          "label": "דוד מים",
+          "loadType": "water-heater",
+          "powerW": 2500,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yjmy57o"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yjq0982",
+       "kind": "device",
+       "device": {
+        "catalogId": "generic-mcb-1p-C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 6,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yjofpb9",
+         "kind": "circuit",
+         "circuit": {
+          "label": "מזגן סלון",
+          "loadType": "ac",
+          "powerW": 1200,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yjpu4d9"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yjtvjyf",
+       "kind": "device",
+       "device": {
+        "catalogId": "generic-mcb-1p-C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 6,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yjrwqta",
+         "kind": "circuit",
+         "circuit": {
+          "label": "מזגן חדר שינה",
+          "loadType": "ac",
+          "powerW": 1200,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yjsvtm6"
+         }
+        }
+       ]
+      },
+      {
+       "id": "n_mwn6z1yjw207v",
+       "kind": "device",
+       "device": {
+        "catalogId": "generic-mcb-1p-C16",
+        "type": "mcb",
+        "poles": 1,
+        "ratingA": 16,
+        "curve": "C",
+        "breakingKA": 6,
+        "modules": 1
+       },
+       "children": [
+        {
+         "id": "c_mwn6z1yjuwye9",
+         "kind": "circuit",
+         "circuit": {
+          "label": "תנור אפייה",
+          "loadType": "oven",
+          "powerW": 2000,
+          "cable": {
+           "mm2": 2.5,
+           "cores": 3,
+           "lengthM": 15
+          },
+          "phase": "L1",
+          "id": "cir_mwn6z1yjvzcv1"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
