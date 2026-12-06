@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from 'react';
 import { he } from '../i18n/he';
 import { hasUnverifiedData, refLabel, runRules, type Issue } from '../rules/engine';
-import { templates, type Template } from '../templates';
+import { blankTemplates, templates, type Template } from '../templates';
 import { panelSummary } from '../model/tree';
 import { SingleLine, singleLineSize } from '../render/SingleLine';
 import { iso } from '../render/common';
@@ -24,7 +24,7 @@ function TemplatePicker({ onPick, onClose }: { onPick: (t: Template) => void; on
         {onClose ? <button className="link" onClick={onClose}>{u.cancel}</button> : null}
       </div>
       <div className="cards">
-        {templates.map((t) => {
+        {[...blankTemplates, ...templates].map((t) => {
           const size = singleLineSize(t.panel);
           return (
             <button key={t.id} className="card" onClick={() => onPick(t)}>

@@ -159,6 +159,12 @@ export const he = {
     templates: 'תבניות',
     chooseTemplate: 'בחרו תבנית להתחלה',
     newFromTemplate: 'לוח חדש מתבנית',
+    blankPanel: {
+      title1: 'לוח ריק חד-פאזי',
+      title3: 'לוח ריק תלת-פאזי',
+      description: (phases: 1 | 3) => `${phases}×40A, מא"ז ראשי בלבד — בונים מאפס`,
+      panelName: 'לוח ראשי',
+    },
     project: 'פרויקט',
     client: 'לקוח',
     address: 'כתובת',

@@ -20,7 +20,7 @@ import {
   selectivityRule,
   transferInterlockRule,
 } from '../engine';
-import { templates } from '../../templates';
+import { blankTemplates, instantiate, templates } from '../../templates';
 
 const mk = (root: Node, over: Partial<Panel> = {}): Panel => ({
   id: 'p',
@@ -269,6 +269,22 @@ describe('rule registry', () => {
       expect(r.title).toMatch(/[֐-׿]/);
       expect(['error', 'warning']).toContain(r.severity);
     }
+  });
+});
+
+describe('blank panels', () => {
+  for (const t of blankTemplates) {
+    it(`${t.title}: main MCB only, no circuits, no issues`, () => {
+      const root = t.panel.root;
+      expect(root.kind === 'device' && root.device.type).toBe('mcb');
+      expect(root.kind === 'device' && root.device.poles).toBe(t.panel.supply.phases);
+      expect(root.kind === 'device' && root.children).toEqual([]);
+      expect(runRules(t.panel)).toEqual([]);
+    });
+  }
+  it('instantiates with fresh ids', () => {
+    const a = instantiate(blankTemplates[0]);
+    expect(a.root.id).not.toBe(instantiate(blankTemplates[0]).root.id);
   });
 });
 
