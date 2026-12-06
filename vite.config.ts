@@ -3,7 +3,11 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
+declare const process: { env: Record<string, string | undefined> };
+
 export default defineConfig({
+  // ב-GitHub Pages האתר יושב תחת /panel-designer/ — ה-workflow מגדיר BASE_PATH
+  base: process.env.BASE_PATH ?? '/',
   plugins: [
     react(),
     VitePWA({
